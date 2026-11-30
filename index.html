@@ -530,15 +530,15 @@
                 <div class="artifact-card" onclick="openArtifactCategory('lifecycle-video')">
                     <div class="artifact-top">
                         <div class="artifact-icon">🎬</div>
-                        <span class="artifact-type">MULTIMEDIA</span>
+                        <span class="artifact-type">MULTIMEDIA · LAZADA 11.11</span>
                     </div>
                     <div class="artifact-info">
                         <h3>Data Engineering Lifecycle Video</h3>
                         <p>
-                            Video link, storyboard/slides, explanation of lifecycle stage decisions, and reflection.
+                            YouTube presentation on Lazada’s 11.11 Mega-Sale data ecosystem, highlighting my segment on Stage 3 (Ingestion) and Stage 4 (Transformation).
                         </p>
                     </div>
-                    <span class="card-link">Watch &amp; Read Reflection →</span>
+                    <span class="card-link">Watch on YouTube &amp; Read Reflection →</span>
                 </div>
 
 
@@ -893,28 +893,28 @@
                 ]
             },
             'lifecycle-video': {
-                tag: 'MULTIMEDIA PRESENTATION',
+                tag: 'MULTIMEDIA PRESENTATION · LAZADA 11.11 CASE STUDY',
                 title: 'Data Engineering Lifecycle Video',
-                description: 'Video presentation, storyboard/slides, and explanation of end-to-end lifecycle decisions.',
+                description: '4:30 group presentation examining the Data Engineering Lifecycle across Lazada’s 11.11 Mega-Sale ecosystem, with my dedicated 75-second segment on Stage 3 (Ingestion) and Stage 4 (Transformation).',
                 items: [
                     {
-                        badge: 'VIDEO & STORYBOARD',
-                        title: 'The Data Engineering Lifecycle Explained',
+                        badge: 'YOUTUBE VIDEO PRESENTATION · MEMBER 2 (STAGES 3 & 4)',
+                        title: 'Lazada 11.11 Mega-Sale: Data Engineering Lifecycle (Ingestion & Transformation)',
                         image: 'images/lifecycle-video-thumb.jpg',
                         details: [
-                            { label: 'Video & Storyboard', text: 'Full video presentation accompanied by our structured storyboard and visual slide deck.' },
-                            { label: 'Lifecycle Decisions', text: 'Structured the narrative sequentially across Generation, Storage, Ingestion, Transformation, and Serving—using real-world examples to show how failures in one stage impact downstream decisions.' },
-                            { label: 'Undercurrents Highlighted', text: 'Emphasised Security, Data Management, DataOps, and Architecture as continuous pillars across every stage.' }
+                            { label: 'Project & Role', text: '3-member group video (4:30 runtime) analysing Lazada’s 11.11 e-commerce ecosystem. As Member 2 (~75s segment), I designed and narrated Stage 03 (Data Ingestion) and Stage 04 (Data Transformation).' },
+                            { label: 'Stage 03 — Hybrid Ingestion', text: 'Contrasted Lazada’s Hot Path (Apache Kafka → Apache Flink at ~80ms latency to prevent flash-sale overselling) with its Cold Path (24-hour scheduled ETL into a staging warehouse for overnight seller payouts and daily revenue reporting).' },
+                            { label: 'Stage 04 — 4-Step Transformation', text: 'Demonstrated turning raw uncleaned JSON logs (raw_events.log) into verified production analytics tables (lazada_prod.order_analytics) via Filter (bot/null removal), Deduplicate (event fingerprinting), Standardize (SGD/THB → MYR & UTC+8), and Enrich/Join.' },
+                            { label: 'Production & Tools', text: 'Designed in Canva (16:9 widescreen, Deep Navy & Lazada Orange branding with webcam safe zone) and edited in Google Vids using staggered animations, muted AI/stock B-roll cutaways, and human voice narration.' }
                         ],
                         links: [
-                            { text: 'Watch Lifecycle Video →', url: 'artifacts/lifecycle-video.mp4' },
-                            { text: 'View Storyboard / Slides PDF →', url: 'artifacts/lifecycle-storyboard.pdf' }
+                            { text: 'Watch on YouTube ↗', url: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID' }
                         ],
                         reflection: {
-                            summary: 'Created and presented an educational video breaking down the 5 stages of the Data Engineering Lifecycle, contributing to scriptwriting, storyboard design, and narration.',
-                            concept: 'Mastered the Reis & Housley Data Engineering Lifecycle framework, clarifying how raw source data is ingested, transformed into clean models, and served for analytics.',
-                            challenge: 'Condensing technical concepts like batch vs. streaming ingestion into a short, engaging video without oversimplifying required tight scripting and clear visuals.',
-                            improvement: 'Next time, I would include a live code walkthrough (e.g., a Python/SQL transformation script) inside the video to demonstrate each stage in action.'
+                            summary: 'Designed the Stage 03 (Ingestion) and Stage 04 (Transformation) visuals and narrated a 75-second segment explaining how Lazada processes high-velocity 11.11 mega-sale events into trusted analytics tables.',
+                            concept: 'Applied the Reis & Housley Data Engineering Lifecycle framework—specifically hybrid streaming vs. batch ingestion architectures (Apache Kafka & Flink vs. scheduled ETL) and automated schema/currency/timezone quality gates.',
+                            challenge: 'Fitting dense technical pipelines, raw JSON log examples, and a 4-step transformation engine into a strict 75-second runtime without overwhelming viewers required concise visual hierarchy and staggered slide animations.',
+                            improvement: 'As a next step, I plan to build a small Python script simulating the 4-step transformation pipeline (filtering bot records, deduplicating double-clicks, and converting currencies to MYR) on sample e-commerce JSON logs.'
                         }
                     }
                 ]
