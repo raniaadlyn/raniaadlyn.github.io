@@ -4,11 +4,12 @@
 
 :root {
     --bg-main: #FBF8F5;
-    --bg-card: #FFFFFF;
-    --bg-latte: #F5ECE4;
+    --bg-card: rgba(255, 255, 255, 0.78);
+    --bg-card-solid: #FFFFFF;
+    --bg-latte: rgba(245, 236, 228, 0.85);
     --bg-pill: #EFE1D4;
     --header-bg: rgba(251, 248, 245, 0.88);
-    --reflection-bg: linear-gradient(135deg, #FDFBFA 0%, #F5ECE4 100%);
+    --reflection-bg: linear-gradient(135deg, rgba(253, 251, 250, 0.92) 0%, rgba(245, 236, 228, 0.92) 100%);
 
     --text-dark: #2C211B;
     --text-muted: #6E5C52;
@@ -21,26 +22,27 @@
     --accent-sage-text: #48634E;
     --accent-peach-soft: #F9EAE3;
 
-    --border-soft: #EADDD2;
+    --border-soft: rgba(234, 221, 210, 0.9);
+    --glass-shadow: 0 12px 32px rgba(107, 76, 59, 0.07);
 
-    /* Forest, Birds & Baby Deer Colors (Light Mode) */
-    --forest-back: rgba(110, 139, 116, 0.14);
-    --forest-tree: rgba(110, 139, 116, 0.22);
-    --forest-front: rgba(196, 130, 105, 0.14);
-    --bird-stroke: rgba(107, 76, 59, 0.28);
-    --deer-fill: rgba(168, 104, 78, 0.42);
-    --deer-spot: rgba(251, 248, 245, 0.85);
-    --firefly-glow: rgba(212, 146, 98, 0.55);
+    /* Misty Mountains, Pine Forest & Birds (Light Mode) */
+    --mountain-far: rgba(110, 139, 116, 0.12);
+    --mountain-mid: rgba(110, 139, 116, 0.19);
+    --pine-fill: rgba(72, 99, 78, 0.24);
+    --hill-front: rgba(196, 130, 105, 0.15);
+    --bird-stroke: rgba(107, 76, 59, 0.32);
+    --firefly-glow: rgba(218, 152, 96, 0.65);
 }
 
-/* Cozy Warm Cocoa & Sage Dark Mode */
+/* Cozy Warm Cocoa & Misty Night Forest Dark Mode */
 body.dark-mode {
     --bg-main: #181311;
-    --bg-card: #221B18;
-    --bg-latte: #2B221E;
+    --bg-card: rgba(34, 27, 24, 0.78);
+    --bg-card-solid: #221B18;
+    --bg-latte: rgba(43, 34, 30, 0.85);
     --bg-pill: #342924;
     --header-bg: rgba(24, 19, 17, 0.88);
-    --reflection-bg: linear-gradient(135deg, #221B18 0%, #2B221E 100%);
+    --reflection-bg: linear-gradient(135deg, rgba(34, 27, 24, 0.94) 0%, rgba(43, 34, 30, 0.94) 100%);
 
     --text-dark: #F5ECE4;
     --text-muted: #C2B2A7;
@@ -53,16 +55,16 @@ body.dark-mode {
     --accent-sage-text: #B4D4B9;
     --accent-peach-soft: rgba(217, 142, 115, 0.16);
 
-    --border-soft: #382D28;
+    --border-soft: rgba(56, 45, 40, 0.92);
+    --glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
 
-    /* Forest, Birds & Baby Deer Colors (Dreamy Night Forest) */
-    --forest-back: rgba(141, 179, 148, 0.12);
-    --forest-tree: rgba(141, 179, 148, 0.2);
-    --forest-front: rgba(217, 142, 115, 0.12);
-    --bird-stroke: rgba(226, 168, 139, 0.28);
-    --deer-fill: rgba(226, 168, 139, 0.45);
-    --deer-spot: rgba(24, 19, 17, 0.85);
-    --firefly-glow: rgba(245, 208, 138, 0.85);
+    /* Misty Mountains, Pine Forest & Birds (Dark Mode) */
+    --mountain-far: rgba(141, 179, 148, 0.1);
+    --mountain-mid: rgba(141, 179, 148, 0.16);
+    --pine-fill: rgba(141, 179, 148, 0.22);
+    --hill-front: rgba(217, 142, 115, 0.12);
+    --bird-stroke: rgba(226, 168, 139, 0.34);
+    --firefly-glow: rgba(245, 208, 138, 0.88);
 }
 
 * {
@@ -102,7 +104,7 @@ a {
 
 
 /* =========================================
-2. DREAMY WOODLAND, LEAVES, BIRDS & BABY DEER
+2. ATMOSPHERIC MIST, BIRDS, LEAVES & PINE FOREST
 ========================================= */
 
 .bg-decoration {
@@ -120,21 +122,49 @@ footer {
     z-index: 1;
 }
 
+/* Warm Sunlit Mist Glow */
+.sun-mist {
+    position: absolute;
+    top: -10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 900px;
+    height: 520px;
+    background: radial-gradient(circle, rgba(245, 204, 168, 0.32) 0%, rgba(233, 240, 234, 0.18) 45%, transparent 72%);
+    filter: blur(40px);
+    animation: sunPulse 10s ease-in-out infinite alternate;
+}
+
+/* Drifting Sunbeams */
+.sunbeam {
+    position: absolute;
+    top: -50px;
+    width: 240px;
+    height: 520px;
+    background: linear-gradient(180deg, rgba(255, 232, 206, 0.24) 0%, transparent 85%);
+    filter: blur(22px);
+    transform-origin: top center;
+    animation: beamSway 12s ease-in-out infinite alternate;
+}
+
+.beam-1 { left: 26%; transform: rotate(-16deg); }
+.beam-2 { right: 24%; transform: rotate(18deg); animation-delay: -5s; }
+
 /* Soft Gradient Blobs */
 .bg-blob {
     position: absolute;
     border-radius: 50%;
-    filter: blur(50px);
-    opacity: 0.9;
-    animation: floatBlob 9s ease-in-out infinite alternate;
+    filter: blur(55px);
+    opacity: 0.85;
+    animation: floatBlob 10s ease-in-out infinite alternate;
 }
 
 .blob-1 {
     width: 420px;
     height: 420px;
-    background: radial-gradient(circle, rgba(212, 132, 106, 0.3) 0%, transparent 70%);
-    top: 20px;
-    right: -50px;
+    background: radial-gradient(circle, rgba(212, 132, 106, 0.28) 0%, transparent 70%);
+    top: 40px;
+    right: -60px;
 }
 
 .blob-2 {
@@ -143,51 +173,42 @@ footer {
     background: radial-gradient(circle, rgba(110, 139, 116, 0.26) 0%, transparent 70%);
     top: 38%;
     left: -70px;
-    animation-delay: -3s;
+    animation-delay: -3.5s;
 }
 
 .blob-3 {
     width: 430px;
     height: 430px;
-    background: radial-gradient(circle, rgba(226, 179, 126, 0.28) 0%, transparent 70%);
-    bottom: 10px;
+    background: radial-gradient(circle, rgba(226, 179, 126, 0.26) 0%, transparent 70%);
+    bottom: 20px;
     right: 6%;
-    animation-delay: -5.5s;
+    animation-delay: -6s;
 }
 
-.blob-4 {
-    width: 340px;
-    height: 340px;
-    background: radial-gradient(circle, rgba(212, 132, 106, 0.2) 0%, transparent 70%);
-    top: 18%;
-    left: 15%;
-    animation-delay: -7s;
-}
-
-/* Gentle Floating Leaves & Tiny Butterflies */
+/* Alive Floating Leaves */
 .nature-float {
     position: absolute;
     font-size: 1.05rem;
-    opacity: 0.32;
+    opacity: 0.36;
     user-select: none;
-    filter: sepia(0.35) saturate(0.8);
-    animation: leafDrift 11s ease-in-out infinite alternate;
+    filter: sepia(0.3) saturate(0.85);
+    animation: leafWindDrift 14s ease-in-out infinite alternate;
 }
 
-.n-1 { top: 15%; right: 11%; animation-duration: 10s; }
-.n-2 { top: 28%; left: 6%; animation-delay: -2.5s; animation-duration: 12s; }
-.n-3 { top: 48%; right: 7%; animation-delay: -4s; animation-duration: 11.5s; }
-.n-4 { top: 62%; left: 9%; font-size: 1rem; opacity: 0.38; animation-delay: -1.8s; animation-duration: 9s; }
-.n-5 { top: 76%; right: 13%; animation-delay: -5.2s; animation-duration: 13s; }
-.n-6 { top: 12%; left: 22%; animation-delay: -3.6s; animation-duration: 10.5s; }
+.n-1 { top: 14%; right: 10%; animation-duration: 11s; }
+.n-2 { top: 27%; left: 5%; animation-delay: -2.5s; animation-duration: 13s; }
+.n-3 { top: 46%; right: 6%; animation-delay: -4s; animation-duration: 12s; }
+.n-4 { top: 61%; left: 8%; animation-delay: -1.8s; animation-duration: 10s; }
+.n-5 { top: 75%; right: 12%; animation-delay: -5.2s; animation-duration: 14s; }
+.n-6 { top: 11%; left: 21%; animation-delay: -3.6s; animation-duration: 11.5s; }
 
-/* Distant Gentle Birds */
+/* Animated Gliding Birds */
 .sky-birds {
     position: absolute;
-    top: 72px;
+    top: 68px;
     left: 0;
     width: 100%;
-    height: 150px;
+    height: 190px;
 }
 
 .bird-wing {
@@ -196,90 +217,103 @@ footer {
     stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.wing-flap {
+    animation: wingBeat 2.2s ease-in-out infinite;
+}
+
+.wing-flap-delay {
+    animation: wingBeat 2.4s ease-in-out infinite -0.9s;
 }
 
 .bird-flock-1 {
-    animation: birdGlide 14s ease-in-out infinite alternate;
+    animation: flockSoarRight 22s ease-in-out infinite alternate;
 }
 
 .bird-flock-2 {
-    animation: birdGlide 18s ease-in-out infinite alternate-reverse;
+    animation: flockSoarLeft 25s ease-in-out infinite alternate;
 }
 
-/* Dreamy Forest Fireflies */
+/* Glowing Forest Fireflies */
 .firefly {
     position: absolute;
     width: 6px;
     height: 6px;
     border-radius: 50%;
     background-color: var(--firefly-glow);
-    box-shadow: 0 0 11px 3px var(--firefly-glow);
-    animation: fireflyDrift 7s ease-in-out infinite alternate;
+    box-shadow: 0 0 12px 3px var(--firefly-glow);
+    animation: fireflyDance 7.5s ease-in-out infinite alternate;
 }
 
-.f-1 { bottom: 16%; left: 18%; animation-duration: 6.5s; }
-.f-2 { bottom: 22%; left: 29%; animation-delay: -2s; animation-duration: 8s; }
-.f-3 { bottom: 14%; left: 42%; animation-delay: -4s; animation-duration: 7.5s; }
-.f-4 { bottom: 20%; right: 26%; animation-delay: -1s; animation-duration: 8.5s; }
-.f-5 { bottom: 15%; right: 15%; animation-delay: -3.5s; animation-duration: 6.8s; }
-.f-6 { bottom: 25%; left: 10%; animation-delay: -5s; animation-duration: 9s; }
+.f-1 { bottom: 18%; left: 14%; animation-duration: 6.5s; }
+.f-2 { bottom: 25%; left: 28%; animation-delay: -2s; animation-duration: 8s; }
+.f-3 { bottom: 15%; left: 46%; animation-delay: -4s; animation-duration: 7.2s; }
+.f-4 { bottom: 22%; right: 24%; animation-delay: -1s; animation-duration: 8.5s; }
+.f-5 { bottom: 16%; right: 12%; animation-delay: -3.5s; animation-duration: 6.8s; }
+.f-6 { bottom: 30%; left: 8%; animation-delay: -5s; animation-duration: 9s; }
+.f-7 { bottom: 28%; right: 36%; animation-delay: -2.8s; animation-duration: 7.8s; }
+.f-8 { bottom: 12%; left: 62%; animation-delay: -4.4s; animation-duration: 8.2s; }
 
-/* Forest Meadow & Baby Deer SVG */
+/* Misty Mountains & Swaying Pine Forest SVG */
 .forest-scene {
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 230px;
+    height: 290px;
 }
 
-.hill-back {
-    fill: var(--forest-back);
+.mountain-far {
+    fill: var(--mountain-far);
     transition: fill 0.35s ease;
 }
 
-.forest-trees polygon {
-    fill: var(--forest-tree);
+.mountain-mid {
+    fill: var(--mountain-mid);
     transition: fill 0.35s ease;
+}
+
+.pine-cluster polygon {
+    fill: var(--pine-fill);
+    transition: fill 0.35s ease;
+}
+
+.pine-left {
+    transform-origin: 100px 320px;
+    animation: pineBreeze 7s ease-in-out infinite alternate;
+}
+
+.pine-right {
+    transform-origin: 1340px 320px;
+    animation: pineBreeze 8s ease-in-out infinite alternate-reverse;
 }
 
 .hill-front {
-    fill: var(--forest-front);
+    fill: var(--hill-front);
     transition: fill 0.35s ease;
 }
 
 .grass-blade {
     fill: none;
-    stroke: var(--forest-tree);
+    stroke: var(--pine-fill);
     stroke-width: 2.2;
     stroke-linecap: round;
+    transform-box: fill-box;
     transform-origin: bottom center;
-    animation: grassSway 4.5s ease-in-out infinite alternate;
+    animation: grassSway 4s ease-in-out infinite alternate;
 }
 
-.baby-deer {
-    fill: var(--deer-fill);
-    transition: fill 0.35s ease;
-    animation: deerBreathe 4s ease-in-out infinite alternate;
+@keyframes sunPulse {
+    0% { opacity: 0.75; transform: translateX(-50%) scale(0.96); }
+    100% { opacity: 1; transform: translateX(-50%) scale(1.05); }
 }
 
-.deer-spot {
-    fill: var(--deer-spot);
-}
-
-.deer-head-group {
-    transform-origin: 54px 22px;
-    animation: deerHeadLook 7s ease-in-out infinite;
-}
-
-.deer-ear {
-    transform-origin: 59px 4px;
-    animation: earTwitch 5s ease-in-out infinite;
-}
-
-.deer-tail {
-    transform-origin: 19px 23px;
-    animation: tailWag 3.2s ease-in-out infinite;
+@keyframes beamSway {
+    0% { opacity: 0.45; transform: rotate(-16deg) translateX(-10px); }
+    100% { opacity: 0.85; transform: rotate(-10deg) translateX(15px); }
 }
 
 @keyframes floatBlob {
@@ -288,50 +322,43 @@ footer {
     100% { transform: translate(-30px, 30px) scale(0.95); }
 }
 
-@keyframes leafDrift {
-    0% { transform: translate(0px, 0px) rotate(-8deg); }
-    50% { transform: translate(18px, 16px) rotate(14deg); }
-    100% { transform: translate(-12px, 28px) rotate(-12deg); }
+@keyframes leafWindDrift {
+    0% { transform: translate(0px, 0px) rotate(-12deg) scale(0.95); }
+    50% { transform: translate(26px, 18px) rotate(18deg) scale(1.05); }
+    100% { transform: translate(-18px, 36px) rotate(-16deg) scale(0.95); }
 }
 
-@keyframes birdGlide {
+@keyframes wingBeat {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(0.55); }
+}
+
+@keyframes flockSoarRight {
     0% { transform: translate(0px, 0px); }
-    50% { transform: translate(22px, -8px); }
-    100% { transform: translate(-15px, 5px); }
+    50% { transform: translate(45px, -14px); }
+    100% { transform: translate(90px, 4px); }
 }
 
-@keyframes fireflyDrift {
-    0% { transform: translate(0, 0) scale(0.8); opacity: 0.35; }
-    50% { transform: translate(18px, -26px) scale(1.25); opacity: 0.95; }
-    100% { transform: translate(-15px, -10px) scale(0.9); opacity: 0.45; }
+@keyframes flockSoarLeft {
+    0% { transform: translate(0px, 0px); }
+    50% { transform: translate(-45px, -12px); }
+    100% { transform: translate(-85px, 6px); }
+}
+
+@keyframes fireflyDance {
+    0% { transform: translate(0, 0) scale(0.75); opacity: 0.25; }
+    50% { transform: translate(22px, -32px) scale(1.3); opacity: 0.95; }
+    100% { transform: translate(-18px, -12px) scale(0.85); opacity: 0.35; }
+}
+
+@keyframes pineBreeze {
+    0% { transform: skewX(-0.8deg); }
+    100% { transform: skewX(0.9deg); }
 }
 
 @keyframes grassSway {
-    0% { transform: rotate(-4deg); }
-    100% { transform: rotate(5deg); }
-}
-
-@keyframes deerBreathe {
-    0% { transform: translate(310px, 146px) scaleY(1); }
-    100% { transform: translate(310px, 145px) scaleY(1.02); }
-}
-
-@keyframes deerHeadLook {
-    0%, 100% { transform: rotate(0deg); }
-    35% { transform: rotate(-6deg); }
-    70% { transform: rotate(4deg); }
-}
-
-@keyframes earTwitch {
-    0%, 88%, 100% { transform: rotate(0deg); }
-    92% { transform: rotate(-10deg); }
-    96% { transform: rotate(4deg); }
-}
-
-@keyframes tailWag {
-    0%, 80%, 100% { transform: rotate(0deg); }
-    86% { transform: rotate(14deg); }
-    93% { transform: rotate(-8deg); }
+    0% { transform: rotate(-6deg); }
+    100% { transform: rotate(7deg); }
 }
 
 @keyframes fadeUp {
@@ -357,7 +384,7 @@ footer {
 
 
 /* =========================================
-3. NAVIGATION & THEME TOGGLE
+3. HEADER & NAVIGATION (UNCHANGED)
 ========================================= */
 
 header {
@@ -456,17 +483,17 @@ header {
 ========================================= */
 
 main {
-    max-width: 1100px;
+    max-width: 1120px;
     margin: 0 auto;
     padding: 0 2rem;
 }
 
 section {
-    padding: 5rem 0;
+    padding: 4.8rem 0;
 }
 
 .section-header {
-    margin-bottom: 2.3rem;
+    margin-bottom: 2.2rem;
 }
 
 .section-tag {
@@ -501,11 +528,11 @@ h2 {
 
 
 /* =========================================
-5. COMBINED HERO & PROFILE SECTION
+5. HERO & PROFILE PICTURE
 ========================================= */
 
 .hero {
-    padding: 5rem 0 4.5rem;
+    padding: 4.8rem 0 4.2rem;
     animation: fadeUp 0.9s ease-out both;
 }
 
@@ -628,7 +655,7 @@ h2 {
 
     border: 1px solid var(--accent-brown);
 
-    box-shadow: 0 4px 14px rgba(107, 76, 59, 0.16);
+    box-shadow: 0 4px 14px rgba(107, 76, 59, 0.2);
 }
 
 .btn-primary:hover {
@@ -640,6 +667,7 @@ h2 {
 
 .btn-secondary {
     background-color: var(--bg-card);
+    backdrop-filter: blur(8px);
     color: var(--accent-brown);
 
     border: 1px solid var(--border-soft);
@@ -651,7 +679,6 @@ h2 {
     transform: translateY(-2px);
 }
 
-/* Quick Social Chips in Hero */
 .hero-socials {
     display: flex;
     flex-wrap: wrap;
@@ -665,6 +692,7 @@ h2 {
     gap: 0.35rem;
 
     background-color: var(--bg-latte);
+    backdrop-filter: blur(6px);
     border: 1px solid var(--border-soft);
     color: var(--accent-brown);
 
@@ -700,7 +728,6 @@ h2 {
     color: var(--accent-soft);
 }
 
-/* Right Column Photo Frame */
 .hero-profile {
     display: flex;
     justify-content: center;
@@ -709,7 +736,7 @@ h2 {
 .profile-frame {
     position: relative;
     padding: 0.85rem;
-    background: linear-gradient(145deg, var(--bg-card) 0%, var(--accent-peach-soft) 100%);
+    background: linear-gradient(145deg, var(--bg-card-solid) 0%, var(--accent-peach-soft) 100%);
     border: 1px solid var(--border-soft);
     border-radius: 26px;
     box-shadow: 0 16px 36px rgba(196, 130, 105, 0.14);
@@ -739,7 +766,7 @@ h2 {
     transform: translateX(-50%);
     white-space: nowrap;
 
-    background-color: var(--bg-card);
+    background-color: var(--bg-card-solid);
     border: 1px solid var(--border-soft);
     color: var(--accent-brown);
 
@@ -757,140 +784,292 @@ h2 {
 
 
 /* =========================================
-6. COMBINED PROFILE & ALIGNED TRACK RECORD CARDS
+6. ABOUT ME, EDUCATION & EXPERIENCE (3-CARD BENTO GRID)
 ========================================= */
 
-.profile-intro-banner {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-soft);
-    border-left: 4px solid var(--accent-brown);
-    border-radius: 18px;
-    padding: 1.5rem 1.8rem;
-    margin-bottom: 1.8rem;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
-}
-
-.profile-intro-banner h3 {
-    font-family: 'Lora', serif;
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-}
-
-.profile-intro-banner p {
-    color: var(--text-muted);
-    font-size: 0.92rem;
-    margin-bottom: 0;
-}
-
-.profile-intro-banner strong {
-    color: var(--text-dark);
-}
-
-/* Side-by-Side Equal Height Cards */
-.aligned-profile-grid {
+.profile-bento-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.8rem;
+    grid-template-columns: 1.35fr 1fr 1.05fr;
+    gap: 1.35rem;
     align-items: stretch;
 }
 
-.profile-panel-card {
+.glass-card {
     background-color: var(--bg-card);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     border: 1px solid var(--border-soft);
+    border-radius: 22px;
+    padding: 1.65rem;
+    box-shadow: var(--glass-shadow);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Card 1: Core Profile & Scrollable Experience */
+.core-vision-card {
     border-top: 4px solid var(--accent-soft);
-    border-radius: 18px;
-    padding: 1.8rem;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+    background: linear-gradient(155deg, rgba(249, 234, 227, 0.65) 0%, var(--bg-card) 58%);
 }
 
-.profile-panel-card.edu-accent-top {
-    border-top-color: var(--accent-sage);
+body.dark-mode .core-vision-card {
+    background: linear-gradient(155deg, rgba(217, 142, 115, 0.14) 0%, var(--bg-card) 58%);
 }
 
-.panel-card-header {
-    margin-bottom: 1rem;
-}
-
-.panel-card-header h3 {
-    font-family: 'Lora', serif;
-    font-size: 1.2rem;
-    color: var(--text-dark);
-}
-
-.pill-badge {
-    display: inline-block;
-
-    font-size: 0.72rem;
-    font-weight: 700;
-
-    color: var(--accent-sage-text);
-    background: var(--accent-sage-soft);
-
-    padding: 0.28rem 0.8rem;
-    border-radius: 999px;
-
-    margin-bottom: 0.7rem;
-}
-
-.track-list-aligned {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    flex-grow: 1;
-    gap: 1rem;
-}
-
-.track-row {
-    display: grid;
-    grid-template-columns: 130px 1fr;
-    gap: 0.85rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid var(--border-soft);
-}
-
-.track-row:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-}
-
-.track-year {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--accent-soft);
-    padding-top: 0.15rem;
-}
-
-.track-row strong {
-    display: block;
-    font-size: 0.94rem;
-    color: var(--text-dark);
-    margin-bottom: 0.2rem;
-}
-
-.track-row p {
-    font-size: 0.84rem;
-    color: var(--text-muted);
-    margin-bottom: 0;
-    line-height: 1.55;
-}
-
-/* Semester 1 to 7 Interactive Bubbles */
-.sem-bubbles {
-    display: flex;
-    flex-wrap: wrap;
+.card-pill-header {
+    display: inline-flex;
+    align-items: center;
     gap: 0.45rem;
+    align-self: flex-start;
+    background-color: var(--bg-card-solid);
+    border: 1px solid var(--border-soft);
+    color: var(--accent-brown);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 0.3rem 0.78rem;
+    border-radius: 999px;
     margin-bottom: 0.9rem;
 }
 
-.sem-pill {
+.dot-indicator {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--accent-soft);
+}
+
+.core-vision-card h3 {
+    font-family: 'Lora', serif;
+    font-size: 1.32rem;
+    color: var(--text-dark);
+    margin-bottom: 0.65rem;
+}
+
+.core-bio-text {
+    font-size: 0.87rem;
+    color: var(--text-muted);
+    line-height: 1.62;
+    margin-bottom: 0;
+}
+
+.core-bio-text strong {
+    color: var(--text-dark);
+}
+
+.card-inner-divider {
+    border-top: 1px solid var(--border-soft);
+    margin: 1.1rem 0 0.95rem;
+}
+
+.sub-block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.sub-block-header h4 {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.card-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent-brown);
+    text-transform: uppercase;
+}
+
+.scroll-hint {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--accent-soft);
+    background-color: var(--accent-peach-soft);
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+}
+
+/* Custom Scrollbar for Card 1 Experience & Card 2 Education */
+.scrollable-card-body {
+    overflow-y: auto;
+    padding-right: 0.45rem;
+}
+
+.scrollable-card-body::-webkit-scrollbar {
+    width: 5px;
+}
+
+.scrollable-card-body::-webkit-scrollbar-track {
+    background: var(--bg-latte);
+    border-radius: 999px;
+}
+
+.scrollable-card-body::-webkit-scrollbar-thumb {
+    background: var(--accent-soft);
+    border-radius: 999px;
+}
+
+.exp-scroll-area {
+    max-height: 185px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.exp-item {
+    background-color: var(--bg-card-solid);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 0.7rem 0.85rem;
+}
+
+.exp-item strong {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--text-dark);
+    line-height: 1.4;
+}
+
+.exp-date {
+    display: inline-block;
+    font-size: 0.71rem;
+    font-weight: 700;
+    color: var(--accent-soft);
+    margin: 0.15rem 0 0.25rem;
+}
+
+.exp-item p {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.48;
+    margin: 0;
+}
+
+/* Card 2: Scrollable Vertical Education Timeline */
+.timeline-card {
+    border-top: 4px solid var(--accent-sage);
+}
+
+.edu-scroll-area {
+    max-height: 365px;
+    flex-grow: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.vertical-timeline {
+    position: relative;
+    padding-left: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.vertical-timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    border-left: 2px dotted var(--accent-soft);
+}
+
+.v-timeline-item {
+    position: relative;
+}
+
+.v-node {
+    position: absolute;
+    left: -1.35rem;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--bg-card-solid);
+    border: 2.5px solid var(--accent-soft);
+}
+
+.v-node.active-node {
+    background-color: var(--accent-soft);
+    box-shadow: 0 0 0 4px var(--accent-peach-soft);
+}
+
+.v-timeline-content h4 {
+    font-family: 'Lora', serif;
+    font-size: 0.96rem;
+    color: var(--text-dark);
+    line-height: 1.35;
+    margin-bottom: 0.2rem;
+}
+
+.v-degree {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+    margin-bottom: 0.45rem;
+}
+
+.v-date-pill {
+    display: inline-block;
     background-color: var(--bg-latte);
     border: 1px solid var(--border-soft);
-    color: var(--text-muted);
-    font-size: 0.76rem;
+    color: var(--accent-brown);
+    font-size: 0.71rem;
     font-weight: 700;
-    padding: 0.32rem 0.78rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.4rem;
+}
+
+.v-tag-pill {
+    background-color: var(--bg-card-solid);
+    border: 1px solid var(--border-soft);
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.35rem 0.7rem;
+    border-radius: 10px;
+    line-height: 1.4;
+}
+
+.card-botanical-accent {
+    position: absolute;
+    bottom: -6px;
+    left: 6px;
+    width: 115px;
+    height: 85px;
+    color: var(--accent-sage);
+    fill: var(--accent-sage);
+    opacity: 0.16;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Card 3: Semester 1-7 Bubbles & Pill List */
+.courses-card {
+    border-top: 4px solid var(--accent-brown);
+}
+
+.sem-bubbles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.85rem 0 1rem;
+}
+
+.sem-pill {
+    background-color: var(--bg-card-solid);
+    border: 1px solid var(--border-soft);
+    color: var(--text-muted);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.3rem 0.72rem;
     border-radius: 999px;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -902,92 +1081,53 @@ h2 {
 }
 
 .sem-pill.active {
-    background-color: var(--accent-brown);
-    border-color: var(--accent-brown);
-    color: var(--bg-main);
+    background-color: var(--accent-soft);
+    border-color: var(--accent-soft);
+    color: #FFFFFF;
 }
 
-.sem-course-box {
-    background-color: var(--bg-main);
-    border: 1px solid var(--border-soft);
-    border-radius: 12px;
-    padding: 0.85rem 1rem;
-    min-height: 132px;
+.sem-course-stack {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    gap: 0.52rem;
+    flex-grow: 1;
 }
 
-.sem-empty-msg {
-    font-size: 0.84rem;
+.course-pill-item {
+    background-color: var(--bg-card-solid);
+    border: 1px solid var(--border-soft);
+    border-radius: 11px;
+    padding: 0.52rem 0.78rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    line-height: 1.38;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+}
+
+.course-pill-item span {
+    color: var(--accent-soft);
+    font-size: 0.75rem;
+    flex-shrink: 0;
+}
+
+.sem-empty-card {
+    background-color: var(--bg-card-solid);
+    border: 1px dashed var(--border-soft);
+    border-radius: 12px;
+    padding: 1.2rem 1rem;
+    font-size: 0.82rem;
     color: var(--text-muted);
     font-style: italic;
+    margin: auto 0;
 }
 
-.edu-divider {
+.card-bottom-footer {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
     border-top: 1px solid var(--border-soft);
-    margin: 1.2rem 0;
-}
-
-.profile-panel-card h4 {
-    font-size: 0.88rem;
-    margin-bottom: 0.65rem;
-}
-
-.course-list {
-    padding-left: 1.2rem;
-
-    color: var(--text-muted);
-    font-size: 0.84rem;
-}
-
-.course-list li {
-    margin-bottom: 0.38rem;
-}
-
-.course-list li:last-child {
-    margin-bottom: 0;
-}
-
-.course-list strong {
-    color: var(--text-dark);
-}
-
-/* Scrollable Experience & Volunteer Box */
-.scrollable-exp-box {
-    max-height: 165px;
-    overflow-y: auto;
-    background-color: var(--bg-main);
-    border: 1px solid var(--border-soft);
-    border-radius: 12px;
-    padding: 0.85rem 0.95rem 0.6rem 0.85rem;
-}
-
-.scrollable-exp-box::-webkit-scrollbar {
-    width: 6px;
-}
-
-.scrollable-exp-box::-webkit-scrollbar-track {
-    background: var(--bg-latte);
-    border-radius: 999px;
-}
-
-.scrollable-exp-box::-webkit-scrollbar-thumb {
-    background: var(--accent-soft);
-    border-radius: 999px;
-}
-
-.scrollable-exp-box::-webkit-scrollbar-thumb:hover {
-    background: var(--accent-brown);
-}
-
-.scrollable-exp-box .course-list li {
-    margin-bottom: 0.7rem;
-    line-height: 1.5;
-}
-
-.scrollable-exp-box .course-list li span {
-    font-size: 0.79rem;
-    color: var(--text-muted);
 }
 
 
@@ -1006,6 +1146,7 @@ h2 {
 
 .skill-group {
     background-color: var(--bg-card);
+    backdrop-filter: blur(12px);
 
     border: 1px solid var(--border-soft);
     padding: 1.7rem;
@@ -1076,6 +1217,7 @@ h2 {
 
 .coming-soon-card {
     background: linear-gradient(135deg, var(--bg-card) 0%, var(--accent-peach-soft) 100%);
+    backdrop-filter: blur(12px);
     border: 1px dashed var(--accent-soft);
     border-radius: 20px;
 
@@ -1092,7 +1234,7 @@ h2 {
 
 .coming-soon-badge {
     display: inline-block;
-    background-color: var(--bg-card);
+    background-color: var(--bg-card-solid);
     color: var(--accent-soft);
     border: 1px solid var(--border-soft);
 
@@ -1166,6 +1308,7 @@ h2 {
     height: 38px;
     border-radius: 50%;
     background-color: var(--bg-card);
+    backdrop-filter: blur(8px);
     border: 1px solid var(--border-soft);
     color: var(--accent-brown);
     font-size: 1rem;
@@ -1221,6 +1364,7 @@ h2 {
 
 .artifact-card {
     background-color: var(--bg-card);
+    backdrop-filter: blur(12px);
 
     border: 1px solid var(--border-soft);
     border-radius: 18px;
@@ -1243,7 +1387,7 @@ h2 {
 .artifact-card:hover {
     transform: translateY(-5px);
     border-color: var(--accent-soft);
-    box-shadow: 0 12px 26px rgba(196, 130, 105, 0.12);
+    box-shadow: 0 12px 26px rgba(196, 130, 105, 0.14);
 }
 
 .artifact-card:hover .card-link {
@@ -1290,7 +1434,6 @@ h2 {
 
 /* =========================================
 10. ARTIFACT DETAIL & REFLECTION SUB-PAGE
-    (Full-Width Landscape Image Framing)
 ========================================= */
 
 .detail-view {
@@ -1312,7 +1455,7 @@ h2 {
 }
 
 .artifact-detail-block {
-    background-color: var(--bg-card);
+    background-color: var(--bg-card-solid);
     border: 1px solid var(--border-soft);
     border-radius: 22px;
     overflow: hidden;
@@ -1392,7 +1535,6 @@ h2 {
     gap: 0.7rem;
 }
 
-/* Reflection Panel inside each Artifact */
 .reflection-box {
     background: var(--reflection-bg);
     padding: 1.8rem 2rem;
@@ -1421,7 +1563,7 @@ h2 {
 }
 
 .reflection-point {
-    background-color: var(--bg-card);
+    background-color: var(--bg-card-solid);
     border: 1px solid var(--border-soft);
     border-radius: 14px;
     padding: 1.15rem 1.3rem;
@@ -1453,6 +1595,7 @@ h2 {
 
 .summary-card {
     background-color: var(--bg-card);
+    backdrop-filter: blur(12px);
     border: 1px solid var(--border-soft);
     border-top: 4px solid var(--accent-soft);
     border-radius: 18px;
@@ -1509,6 +1652,7 @@ h2 {
 
 .ack-card {
     background-color: var(--bg-card);
+    backdrop-filter: blur(12px);
     border: 1px solid var(--border-soft);
     border-radius: 18px;
     padding: 1.8rem;
@@ -1538,17 +1682,20 @@ h2 {
 
 
 /* =========================================
-12. CONTACT
+12. CONTACT (FROSTED GLASS CARD)
 ========================================= */
 
 .contact-box {
-    background: linear-gradient(135deg, var(--bg-latte) 0%, var(--accent-peach-soft) 100%);
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 
     border: 1px solid var(--border-soft);
-    border-radius: 24px;
+    border-radius: 26px;
 
-    padding: 3.5rem 2rem;
+    padding: 3.8rem 2rem;
     text-align: center;
+    box-shadow: var(--glass-shadow);
 }
 
 .contact-box h2 {
@@ -1574,7 +1721,7 @@ h2 {
 ========================================= */
 
 footer {
-    max-width: 1100px;
+    max-width: 1120px;
     margin: 0 auto;
 
     padding: 2.5rem 2rem;
@@ -1610,7 +1757,19 @@ footer {
 14. TABLET RESPONSIVENESS
 ========================================= */
 
-@media (max-width: 950px) {
+@media (max-width: 1024px) {
+
+    .profile-bento-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .core-vision-card {
+        grid-column: span 2;
+    }
+
+}
+
+@media (max-width: 900px) {
 
     .navbar {
         flex-direction: column;
@@ -1638,10 +1797,14 @@ footer {
         justify-content: center;
     }
 
-    .aligned-profile-grid,
+    .profile-bento-grid,
     .summary-grid,
     .ack-grid {
         grid-template-columns: 1fr;
+    }
+
+    .core-vision-card {
+        grid-column: auto;
     }
 
 }
@@ -1696,11 +1859,6 @@ footer {
 
     h2 {
         font-size: 1.7rem;
-    }
-
-    .track-row {
-        grid-template-columns: 1fr;
-        gap: 0.25rem;
     }
 
     .artifact-slider .artifact-card {
