@@ -19,23 +19,22 @@
 
 <body>
 
-    <!-- DREAMY FOREST, FIREFLIES & BABY DEER AMBIENT BACKGROUND -->
+    <!-- DREAMY WOODLAND, LEAVES, BIRDS, FIREFLIES & BABY DEER BACKGROUND -->
     <div class="bg-decoration" aria-hidden="true">
         <span class="bg-blob blob-1"></span>
         <span class="bg-blob blob-2"></span>
         <span class="bg-blob blob-3"></span>
         <span class="bg-blob blob-4"></span>
 
-        <!-- Drifting Forest Sparkles & Fireflies -->
-        <span class="bg-particle p-1">✦</span>
-        <span class="bg-particle p-2">◈</span>
-        <span class="bg-particle p-3">⬡</span>
-        <span class="bg-particle p-4">✧</span>
-        <span class="bg-particle p-5">❖</span>
-        <span class="bg-particle p-6">{ }</span>
-        <span class="bg-particle p-7">✦</span>
-        <span class="bg-particle p-8">◈</span>
+        <!-- Gentle Floating Leaves & Tiny Butterflies -->
+        <span class="nature-float n-1">🍃</span>
+        <span class="nature-float n-2">🌿</span>
+        <span class="nature-float n-3">🍂</span>
+        <span class="nature-float n-4">🦋</span>
+        <span class="nature-float n-5">🍃</span>
+        <span class="nature-float n-6">🌿</span>
 
+        <!-- Glowing Forest Fireflies -->
         <span class="firefly f-1"></span>
         <span class="firefly f-2"></span>
         <span class="firefly f-3"></span>
@@ -43,21 +42,32 @@
         <span class="firefly f-5"></span>
         <span class="firefly f-6"></span>
 
+        <!-- Distant Gentle Birds in the Sky -->
+        <svg class="sky-birds" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMin slice">
+            <g class="bird-flock bird-flock-1">
+                <path class="bird-wing" d="M220,55 Q228,46 236,55 Q244,46 252,55" />
+                <path class="bird-wing" d="M262,42 Q268,35 274,42 Q280,35 286,42" />
+                <path class="bird-wing" d="M245,68 Q251,61 257,68 Q263,61 269,68" />
+            </g>
+            <g class="bird-flock bird-flock-2">
+                <path class="bird-wing" d="M1080,48 Q1087,40 1094,48 Q1101,40 1108,48" />
+                <path class="bird-wing" d="M1118,60 Q1124,53 1130,60 Q1136,53 1142,60" />
+            </g>
+        </svg>
+
         <!-- Dreamy Forest Meadow & Baby Deer Silhouette -->
         <svg class="forest-scene" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
             <!-- Distant Misty Forest Hills -->
             <path class="hill-back" d="M0,185 Q240,125 520,175 T1040,160 T1440,180 L1440,260 L0,260 Z" />
 
-            <!-- Soft Woodland Trees (Left & Right Framing) -->
+            <!-- Soft Woodland Trees -->
             <g class="forest-trees">
-                <!-- Left Pine Cluster -->
                 <polygon points="65,195 95,115 125,195" />
                 <polygon points="55,215 95,140 135,215" />
                 <polygon points="125,200 148,135 171,200" />
                 <polygon points="118,220 148,155 178,220" />
                 <polygon points="175,208 192,160 209,208" />
 
-                <!-- Right Pine Cluster -->
                 <polygon points="1250,205 1272,145 1294,205" />
                 <polygon points="1295,198 1325,120 1355,198" />
                 <polygon points="1285,220 1325,145 1365,220" />
@@ -77,34 +87,24 @@
 
             <!-- Gentle Baby Deer (Fawn) in Open Grass -->
             <g class="baby-deer" transform="translate(310, 146)">
-                <!-- Back & Front Legs -->
                 <rect x="20" y="34" width="3.5" height="22" rx="1.7" />
                 <rect x="27" y="35" width="3.2" height="21" rx="1.6" />
                 <rect x="46" y="34" width="3.5" height="22" rx="1.7" />
                 <rect x="53" y="35" width="3.2" height="21" rx="1.6" />
 
-                <!-- Fawn Body -->
                 <ellipse cx="38" cy="28" rx="20" ry="11" />
-
-                <!-- Fawn Tail (Wags gently) -->
                 <path class="deer-tail" d="M18,24 Q10,18 13,13 Q18,16 20,23 Z" />
 
-                <!-- Fawn Spots (Soft Cream/Latte) -->
                 <circle class="deer-spot" cx="29" cy="25" r="1.4" />
                 <circle class="deer-spot" cx="35" cy="23" r="1.5" />
                 <circle class="deer-spot" cx="42" cy="25" r="1.4" />
                 <circle class="deer-spot" cx="33" cy="29" r="1.3" />
                 <circle class="deer-spot" cx="40" cy="29" r="1.3" />
 
-                <!-- Animated Neck & Head -->
                 <g class="deer-head-group">
-                    <!-- Neck -->
                     <path d="M50,24 L57,7 L64,9 L58,27 Z" />
-                    <!-- Head -->
                     <ellipse cx="64" cy="7" rx="7.5" ry="5" transform="rotate(-12 64 7)" />
-                    <!-- Snout -->
                     <ellipse cx="70" cy="8" rx="4" ry="2.8" />
-                    <!-- Delicate Ears -->
                     <ellipse class="deer-ear" cx="58" cy="1" rx="2.5" ry="6" transform="rotate(-28 58 1)" />
                     <ellipse class="deer-ear" cx="61" cy="0" rx="2.2" ry="5.5" transform="rotate(-10 61 0)" />
                 </g>
@@ -239,42 +239,41 @@
                 <span class="section-tag">PROFESSIONAL PROFILE &amp; TRACK RECORD</span>
                 <h2>About Me, Education &amp; Experience</h2>
                 <p class="section-description">
-                    Academic background, career vision, relevant coursework, and leadership journey in one view.
+                    Academic background, career vision, semester coursework, and leadership journey in one view.
                 </p>
             </div>
 
-            <div class="about-grid">
+            <!-- Bio Intro Strip -->
+            <div class="profile-intro-banner">
+                <h3>Core Profile &amp; Career Vision</h3>
+                <p>
+                    I am a first-year undergraduate pursuing a <strong>Bachelor of Computer Science (Data Engineering) with Honours</strong> at Universiti Teknologi Malaysia (UTM), Skudai, Johor. Focused on <strong>Python, SQL, C++, and JavaScript</strong>, I am passionate about end-to-end data pipelines, data quality validation, and cloud computing—aiming to build resilient data solutions that improve infrastructure and opportunities in rural areas.
+                </p>
+            </div>
 
-                <!-- Left: Core Vision & Compact Education Track Record -->
-                <div class="about-text">
+            <!-- Aligned Equal-Height Two-Column Cards -->
+            <div class="aligned-profile-grid">
 
-                    <h3>Core Profile &amp; Career Vision</h3>
+                <!-- Left Card: Academic Track Record -->
+                <div class="profile-panel-card">
+                    <div class="panel-card-header">
+                        <span class="pill-badge">EDUCATION TIMELINE</span>
+                        <h3>Academic Track Record</h3>
+                    </div>
 
-                    <p>
-                        I am a first-year undergraduate pursuing a
-                        <strong>Bachelor of Computer Science (Data Engineering) with Honours</strong> at Universiti Teknologi Malaysia (UTM), Skudai, Johor.
-                    </p>
-
-                    <p>
-                        <strong>Technical Interests &amp; Mission:</strong> Focused on <strong>Python, SQL, C++, and JavaScript</strong>, with strong interests in end-to-end data pipelines, data quality validation, and cloud computing—aiming to build resilient data solutions that improve infrastructure and opportunities in rural areas.
-                    </p>
-
-                    <!-- Compact Education & Academic Track Record -->
-                    <div class="compact-track-record">
-                        <h4>Academic Track Record</h4>
-
+                    <div class="track-list-aligned">
                         <div class="track-row">
                             <span class="track-year">Oct 2026 – Present</span>
                             <div>
                                 <strong>Universiti Teknologi Malaysia (UTM)</strong>
-                                <p>B.Sc. Computer Science (Data Engineering) with Honours · Active Member of PERSAKA</p>
+                                <p>Bachelor of Computer Science (Data Engineering) with Honours · Active Member of PERSAKA</p>
                             </div>
                         </div>
 
                         <div class="track-row">
                             <span class="track-year">Jun 2025 – May 2026</span>
                             <div>
-                                <strong>Kolej Matrikulasi Kedah · CGPA: 4.00</strong>
+                                <strong>Kolej Matrikulasi Kedah</strong>
                                 <p>Physical Sciences · Head of Activity Dept, Entrepreneurship Day Committee, 3rd Place State Women Softball</p>
                             </div>
                         </div>
@@ -282,46 +281,43 @@
                         <div class="track-row">
                             <span class="track-year">Mar 2023 – Feb 2025</span>
                             <div>
-                                <strong>MARA Junior Science College (MRSM) · SPM: 8A 1B+</strong>
+                                <strong>MRSM Pengkalan Chepa</strong>
                                 <p>Pure Science · Exco BADAR, Vice President &amp; Vice Secretary of Young Biologist Club, Chess Club</p>
                             </div>
                         </div>
                     </div>
-
                 </div>
 
 
-                <!-- Right: Programme, Relevant Courses & Scrollable Experience & Volunteer -->
-                <div class="edu-card">
+                <!-- Right Card: Relevant Courses (Sem 1–7 Bubbles) & Scrollable Experience -->
+                <div class="profile-panel-card edu-accent-top">
 
-                    <span class="pill-badge">
-                        Oct 2026 – Present
-                    </span>
+                    <div class="panel-card-header">
+                        <span class="pill-badge">UTM · 2026 – PRESENT</span>
+                        <h3>Relevant Courses by Semester</h3>
+                    </div>
 
-                    <h3>
-                        Bachelor of Computer Science
-                        (Data Engineering) with Honours
-                    </h3>
+                    <!-- Sem 1 to Sem 7 Interactive Bubbles -->
+                    <div class="sem-bubbles" role="tablist" aria-label="Coursework Semesters">
+                        <button type="button" class="sem-pill active" onclick="selectSemester(1, this)">Sem 1</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(2, this)">Sem 2</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(3, this)">Sem 3</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(4, this)">Sem 4</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(5, this)">Sem 5</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(6, this)">Sem 6</button>
+                        <button type="button" class="sem-pill" onclick="selectSemester(7, this)">Sem 7</button>
+                    </div>
 
-                    <p class="institution">
-                        Universiti Teknologi Malaysia (UTM)
-                    </p>
-
-                    <p class="edu-details">
-                        Skudai, Johor, Malaysia
-                    </p>
-
-                    <div class="edu-divider"></div>
-
-                    <h4>Relevant Courses</h4>
-
-                    <ul class="course-list">
-                        <li>Fundamental Programming Concept (C++)</li>
-                        <li>Data Engineering Ecosystem</li>
-                        <li>Introduction to Cloud Computing</li>
-                        <li>Discrete Structure</li>
-                        <li>Computer System &amp; Organization</li>
-                    </ul>
+                    <!-- Dynamic Semester Course Display -->
+                    <div id="sem-course-display" class="sem-course-box">
+                        <ul class="course-list">
+                            <li>Fundamental Programming Concept (C++)</li>
+                            <li>Data Engineering Ecosystem</li>
+                            <li>Introduction to Cloud Computing</li>
+                            <li>Discrete Structure</li>
+                            <li>Computer System &amp; Organization</li>
+                        </ul>
+                    </div>
 
                     <div class="edu-divider"></div>
 
@@ -342,11 +338,11 @@
                                 <span>2025 – 2026 · Supported event logistics, booth operations, and student entrepreneurship outreach.</span>
                             </li>
                             <li>
-                                <strong>Exco — Badan Dakwah &amp; Rohani (BADAR), MRSM</strong><br>
+                                <strong>Exco — Badan Dakwah &amp; Rohani (BADAR), MRSM Pengkalan Chepa</strong><br>
                                 <span>2023 – 2024 · Organised community welfare initiatives, spiritual programmes, and student volunteer drives.</span>
                             </li>
                             <li>
-                                <strong>Vice President &amp; Vice Secretary — Young Biologist Club, MRSM</strong><br>
+                                <strong>Vice President &amp; Vice Secretary — Young Biologist Club, MRSM Pengkalan Chepa</strong><br>
                                 <span>2023 – 2024 · Led club administration, science outreach activities, and peer learning sessions.</span>
                             </li>
                         </ul>
@@ -450,25 +446,35 @@
         </section>
 
 
-        <!-- ARTIFACTS DIRECTORY -->
+        <!-- ARTIFACTS DIRECTORY (HORIZONTAL SLIDER + SHOW ALL 7 TOGGLE) -->
         <section id="artifacts">
 
-            <div class="section-header">
+            <div class="artifacts-header-bar">
+                <div class="section-header" style="margin-bottom: 0;">
+                    <span class="section-tag">
+                        ACADEMIC SHOWCASE &amp; REFLECTIONS
+                    </span>
 
-                <span class="section-tag">
-                    ACADEMIC SHOWCASE &amp; REFLECTIONS
-                </span>
+                    <h2>My Artifacts</h2>
 
-                <h2>My Artifacts</h2>
+                    <p class="section-description">
+                        Swipe horizontally or toggle to view all 7 categories at once. Click any card for full details and reflections.
+                    </p>
+                </div>
 
-                <p class="section-description">
-                    Click any category below to view the evidence, technical details, and reflections for each artifact.
-                </p>
-
+                <div class="artifact-controls">
+                    <div id="slider-arrows" class="slider-arrows">
+                        <button type="button" class="arrow-btn" onclick="slideArtifacts(-1)" aria-label="Slide left">←</button>
+                        <button type="button" class="arrow-btn" onclick="slideArtifacts(1)" aria-label="Slide right">→</button>
+                    </div>
+                    <button type="button" id="toggle-artifacts-view" class="btn btn-secondary btn-sm" onclick="toggleArtifactsLayout()">
+                        Show All (7) ⊞
+                    </button>
+                </div>
             </div>
 
 
-            <div class="artifact-grid">
+            <div id="artifact-track" class="artifact-slider">
 
                 <!-- 1. DESIGN THINKING AND FIGMA PROJECT -->
                 <div class="artifact-card" onclick="openArtifactCategory('design-thinking')">
@@ -727,7 +733,6 @@
 
     <!-- =========================================
          ARTIFACT DETAIL SUB-PAGE VIEW
-         (Opens when any Artifact category is clicked)
     ========================================= -->
     <main id="artifact-detail-view" class="detail-view hidden">
 
@@ -745,7 +750,6 @@
                 </p>
             </div>
 
-            <!-- Dynamic Artifact & Reflection Container -->
             <div id="detail-items-container" class="detail-stack"></div>
 
         </section>
@@ -770,10 +774,10 @@
 
 
     <!-- =========================================
-         DARK MODE & ARTIFACT SUB-PAGE SCRIPT
+         INTERACTIVE SCRIPTS (DARK MODE, SEMESTERS, SLIDER & ARTIFACTS)
     ========================================= -->
     <script>
-        /* --- Theme Toggle (Light / Dark Mode) --- */
+        /* --- 1. Theme Toggle (Light / Dark Mode) --- */
         const themeToggleBtn = document.getElementById('theme-toggle');
         const themeIcon = document.getElementById('theme-icon');
 
@@ -789,7 +793,74 @@
             localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
         });
 
-        /* --- Artifact Sub-Page Data --- */
+        /* --- 2. Semester 1 to 7 Course Selector --- */
+        const semesterCourses = {
+            1: [
+                'Fundamental Programming Concept (C++)',
+                'Data Engineering Ecosystem',
+                'Introduction to Cloud Computing',
+                'Discrete Structure',
+                'Computer System & Organization'
+            ],
+            2: [],
+            3: [],
+            4: [],
+            5: [],
+            6: [],
+            7: []
+        };
+
+        function selectSemester(semNum, btnElement) {
+            document.querySelectorAll('.sem-pill').forEach(pill => pill.classList.remove('active'));
+            btnElement.classList.add('active');
+
+            const displayBox = document.getElementById('sem-course-display');
+            const courses = semesterCourses[semNum] || [];
+
+            if (courses.length > 0) {
+                displayBox.innerHTML = `
+                    <ul class="course-list">
+                        ${courses.map(course => `<li>${course}</li>`).join('')}
+                    </ul>
+                `;
+            } else {
+                displayBox.innerHTML = `
+                    <p class="sem-empty-msg">
+                        No courses recorded yet for <strong>Semester ${semNum}</strong>. Upcoming subjects will be updated here as I progress through my degree.
+                    </p>
+                `;
+            }
+        }
+
+        /* --- 3. Artifacts Horizontal Slider & Show All Toggle --- */
+        let showAllArtifacts = false;
+
+        function slideArtifacts(direction) {
+            const track = document.getElementById('artifact-track');
+            track.scrollBy({ left: direction * 340, behavior: 'smooth' });
+        }
+
+        function toggleArtifactsLayout() {
+            const track = document.getElementById('artifact-track');
+            const toggleBtn = document.getElementById('toggle-artifacts-view');
+            const arrows = document.getElementById('slider-arrows');
+
+            showAllArtifacts = !showAllArtifacts;
+
+            if (showAllArtifacts) {
+                track.classList.remove('artifact-slider');
+                track.classList.add('artifact-grid-all');
+                arrows.classList.add('hidden');
+                toggleBtn.textContent = 'Carousel View ↔';
+            } else {
+                track.classList.remove('artifact-grid-all');
+                track.classList.add('artifact-slider');
+                arrows.classList.remove('hidden');
+                toggleBtn.textContent = 'Show All (7) ⊞';
+            }
+        }
+
+        /* --- 4. Artifact Sub-Page Data --- */
         const artifactData = {
             'design-thinking': {
                 tag: 'UI/UX & PROTOTYPING',
