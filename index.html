@@ -19,7 +19,7 @@
 
 <body>
 
-    <!-- ATMOSPHERIC MISTY MOUNTAINS, PINE FOREST, BIRDS, LEAVES & FIREFLIES -->
+    <!-- ATMOSPHERIC MISTY MOUNTAINS, PINE FOREST, BUTTERFLIES, BIRDS & BABY DEER -->
     <div class="bg-decoration" aria-hidden="true">
         <!-- Warm Sunlit Mist & Ambient Glows -->
         <div class="sun-mist"></div>
@@ -31,15 +31,39 @@
         <div class="sunbeam beam-1"></div>
         <div class="sunbeam beam-2"></div>
 
-        <!-- Alive Floating Leaves & Botanical Motifs -->
+        <!-- Alive Floating Leaves -->
         <span class="nature-float n-1">🍃</span>
         <span class="nature-float n-2">🌿</span>
         <span class="nature-float n-3">🍂</span>
         <span class="nature-float n-4">🍃</span>
         <span class="nature-float n-5">🌿</span>
-        <span class="nature-float n-6">🍂</span>
 
-        <!-- Glowing Fireflies / Forest Dust -->
+        <!-- Animated Flapping Butterflies -->
+        <div class="butterfly-wrapper b-1">
+            <svg class="butterfly-svg" viewBox="0 0 40 36">
+                <path class="b-wing-left" d="M20,18 C11,6 2,8 5,18 C2,26 12,30 20,21 Z" />
+                <path class="b-wing-right" d="M20,18 C29,6 38,8 35,18 C38,26 28,30 20,21 Z" />
+                <line class="b-body" x1="20" y1="11" x2="20" y2="26" />
+            </svg>
+        </div>
+
+        <div class="butterfly-wrapper b-2">
+            <svg class="butterfly-svg" viewBox="0 0 40 36">
+                <path class="b-wing-left" d="M20,18 C11,6 2,8 5,18 C2,26 12,30 20,21 Z" />
+                <path class="b-wing-right" d="M20,18 C29,6 38,8 35,18 C38,26 28,30 20,21 Z" />
+                <line class="b-body" x1="20" y1="11" x2="20" y2="26" />
+            </svg>
+        </div>
+
+        <div class="butterfly-wrapper b-3">
+            <svg class="butterfly-svg" viewBox="0 0 40 36">
+                <path class="b-wing-left" d="M20,18 C11,6 2,8 5,18 C2,26 12,30 20,21 Z" />
+                <path class="b-wing-right" d="M20,18 C29,6 38,8 35,18 C38,26 28,30 20,21 Z" />
+                <line class="b-body" x1="20" y1="11" x2="20" y2="26" />
+            </svg>
+        </div>
+
+        <!-- Glowing Forest Fireflies -->
         <span class="firefly f-1"></span>
         <span class="firefly f-2"></span>
         <span class="firefly f-3"></span>
@@ -64,7 +88,7 @@
             </g>
         </svg>
 
-        <!-- Layered Misty Mountain Ridges & Swaying Pine Forest -->
+        <!-- Layered Misty Mountain Ridges, Pine Forest & Baby Deer -->
         <svg class="forest-scene" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice">
             <!-- Distant Soft Mountain Ridge -->
             <path class="mountain-far" d="M0,210 L180,120 L380,195 L610,105 L860,185 L1120,115 L1320,175 L1440,145 L1440,320 L0,320 Z" />
@@ -72,7 +96,7 @@
             <!-- Mid-Ground Rolling Misty Foothills -->
             <path class="mountain-mid" d="M0,235 Q280,165 560,220 T1120,195 T1440,225 L1440,320 L0,320 Z" />
 
-            <!-- Left Pine Tree Cluster (Gently Swaying) -->
+            <!-- Left Pine Tree Cluster -->
             <g class="pine-cluster pine-left">
                 <polygon points="20,295 62,135 104,295" />
                 <polygon points="10,320 62,175 114,320" />
@@ -82,7 +106,7 @@
                 <polygon points="180,310 202,220 224,310" />
             </g>
 
-            <!-- Right Pine Tree Cluster (Gently Swaying) -->
+            <!-- Right Pine Tree Cluster -->
             <g class="pine-cluster pine-right">
                 <polygon points="1225,310 1248,215 1271,310" />
                 <polygon points="1265,305 1295,185 1325,305" />
@@ -102,10 +126,35 @@
                 <path class="grass-blade" d="M920,260 Q914,242 907,234 M923,260 Q926,240 932,232" />
                 <path class="grass-blade" d="M1140,254 Q1134,236 1127,228 M1143,254 Q1146,234 1152,226" />
             </g>
+
+            <!-- Gentle Baby Deer (Fawn) in Open Meadow -->
+            <g class="baby-deer" transform="translate(350, 200)">
+                <rect x="20" y="34" width="3.5" height="22" rx="1.7" />
+                <rect x="27" y="35" width="3.2" height="21" rx="1.6" />
+                <rect x="46" y="34" width="3.5" height="22" rx="1.7" />
+                <rect x="53" y="35" width="3.2" height="21" rx="1.6" />
+
+                <ellipse cx="38" cy="28" rx="20" ry="11" />
+                <path class="deer-tail" d="M18,24 Q10,18 13,13 Q18,16 20,23 Z" />
+
+                <circle class="deer-spot" cx="29" cy="25" r="1.4" />
+                <circle class="deer-spot" cx="35" cy="23" r="1.5" />
+                <circle class="deer-spot" cx="42" cy="25" r="1.4" />
+                <circle class="deer-spot" cx="33" cy="29" r="1.3" />
+                <circle class="deer-spot" cx="40" cy="29" r="1.3" />
+
+                <g class="deer-head-group">
+                    <path d="M50,24 L57,7 L64,9 L58,27 Z" />
+                    <ellipse cx="64" cy="7" rx="7.5" ry="5" transform="rotate(-12 64 7)" />
+                    <ellipse cx="70" cy="8" rx="4" ry="2.8" />
+                    <ellipse class="deer-ear" cx="58" cy="1" rx="2.5" ry="6" transform="rotate(-28 58 1)" />
+                    <ellipse class="deer-ear" cx="61" cy="0" rx="2.2" ry="5.5" transform="rotate(-10 61 0)" />
+                </g>
+            </g>
         </svg>
     </div>
 
-    <!-- ORIGINAL HEADER & NAVIGATION -->
+    <!-- HEADER & NAVIGATION -->
     <header>
         <nav class="navbar">
 
@@ -144,11 +193,6 @@
             <div class="hero-grid">
 
                 <div class="hero-content">
-
-                    <div class="status-pill">
-                        <span class="pulse-dot"></span>
-                        Bachelor of Computer Science (Data Engineering) with Honours • UTM
-                    </div>
 
                     <p class="hero-greeting">PROFESSIONAL E-PORTFOLIO</p>
 
@@ -223,7 +267,7 @@
         </section>
 
 
-        <!-- 2. ABOUT ME, EDUCATION & EXPERIENCE (3-CARD BENTO REFERENCE LAYOUT) -->
+        <!-- 2. ABOUT ME, EDUCATION & EXPERIENCE (NATURAL HEIGHT 3-CARD LAYOUT) -->
         <section id="profile">
 
             <div class="section-header">
@@ -236,7 +280,7 @@
 
             <div class="profile-bento-grid">
 
-                <!-- CARD 1 (LEFT): CORE PROFILE & SCROLLABLE EXPERIENCE & VOLUNTEER -->
+                <!-- CARD 1 (LEFT): CORE PROFILE & EXPERIENCE & VOLUNTEER -->
                 <div class="glass-card core-vision-card">
                     <div class="card-pill-header">
                         <span class="dot-indicator"></span>
@@ -253,7 +297,6 @@
 
                     <div class="sub-block-header">
                         <h4>Experience &amp; Volunteer</h4>
-                        <span class="scroll-hint">Scroll ↕</span>
                     </div>
 
                     <div class="scrollable-card-body exp-scroll-area">
@@ -294,7 +337,6 @@
                 <div class="glass-card timeline-card">
                     <div class="sub-block-header">
                         <span class="card-eyebrow">EDUCATION TIMELINE</span>
-                        <span class="scroll-hint">Scroll ↕</span>
                     </div>
 
                     <div class="scrollable-card-body edu-scroll-area">
@@ -692,7 +734,7 @@
         </section>
 
 
-        <!-- CONTACT (FROSTED GLASS PANEL INSPIRED BY REFERENCE) -->
+        <!-- CONTACT (TRANSLUCENT FROSTED GLASS PANEL) -->
         <section id="contact">
 
             <div class="contact-box">
