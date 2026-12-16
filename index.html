@@ -19,100 +19,93 @@
 
 <body>
 
-    <!-- DREAMY WOODLAND, LEAVES, BIRDS, FIREFLIES & BABY DEER BACKGROUND -->
+    <!-- ATMOSPHERIC MISTY MOUNTAINS, PINE FOREST, BIRDS, LEAVES & FIREFLIES -->
     <div class="bg-decoration" aria-hidden="true">
+        <!-- Warm Sunlit Mist & Ambient Glows -->
+        <div class="sun-mist"></div>
         <span class="bg-blob blob-1"></span>
         <span class="bg-blob blob-2"></span>
         <span class="bg-blob blob-3"></span>
-        <span class="bg-blob blob-4"></span>
 
-        <!-- Gentle Floating Leaves & Tiny Butterflies -->
+        <!-- Drifting Sunbeams -->
+        <div class="sunbeam beam-1"></div>
+        <div class="sunbeam beam-2"></div>
+
+        <!-- Alive Floating Leaves & Botanical Motifs -->
         <span class="nature-float n-1">🍃</span>
         <span class="nature-float n-2">🌿</span>
         <span class="nature-float n-3">🍂</span>
-        <span class="nature-float n-4">🦋</span>
-        <span class="nature-float n-5">🍃</span>
-        <span class="nature-float n-6">🌿</span>
+        <span class="nature-float n-4">🍃</span>
+        <span class="nature-float n-5">🌿</span>
+        <span class="nature-float n-6">🍂</span>
 
-        <!-- Glowing Forest Fireflies -->
+        <!-- Glowing Fireflies / Forest Dust -->
         <span class="firefly f-1"></span>
         <span class="firefly f-2"></span>
         <span class="firefly f-3"></span>
         <span class="firefly f-4"></span>
         <span class="firefly f-5"></span>
         <span class="firefly f-6"></span>
+        <span class="firefly f-7"></span>
+        <span class="firefly f-8"></span>
 
-        <!-- Distant Gentle Birds in the Sky -->
-        <svg class="sky-birds" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMin slice">
+        <!-- Animated Birds Gliding Across the Sky -->
+        <svg class="sky-birds" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMin slice">
             <g class="bird-flock bird-flock-1">
-                <path class="bird-wing" d="M220,55 Q228,46 236,55 Q244,46 252,55" />
-                <path class="bird-wing" d="M262,42 Q268,35 274,42 Q280,35 286,42" />
-                <path class="bird-wing" d="M245,68 Q251,61 257,68 Q263,61 269,68" />
+                <path class="bird-wing wing-flap" d="M180,68 Q189,58 198,68 Q207,58 216,68" />
+                <path class="bird-wing wing-flap-delay" d="M224,52 Q231,44 238,52 Q245,44 252,52" />
+                <path class="bird-wing wing-flap" d="M206,82 Q213,74 220,82 Q227,74 234,82" />
+                <path class="bird-wing wing-flap-delay" d="M258,64 Q264,57 270,64 Q276,57 282,64" />
             </g>
             <g class="bird-flock bird-flock-2">
-                <path class="bird-wing" d="M1080,48 Q1087,40 1094,48 Q1101,40 1108,48" />
-                <path class="bird-wing" d="M1118,60 Q1124,53 1130,60 Q1136,53 1142,60" />
+                <path class="bird-wing wing-flap-delay" d="M1120,58 Q1128,49 1136,58 Q1144,49 1152,58" />
+                <path class="bird-wing wing-flap" d="M1162,72 Q1169,64 1176,72 Q1183,64 1190,72" />
+                <path class="bird-wing wing-flap-delay" d="M1090,76 Q1096,69 1102,76 Q1108,69 1114,76" />
             </g>
         </svg>
 
-        <!-- Dreamy Forest Meadow & Baby Deer Silhouette -->
-        <svg class="forest-scene" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
-            <!-- Distant Misty Forest Hills -->
-            <path class="hill-back" d="M0,185 Q240,125 520,175 T1040,160 T1440,180 L1440,260 L0,260 Z" />
+        <!-- Layered Misty Mountain Ridges & Swaying Pine Forest -->
+        <svg class="forest-scene" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice">
+            <!-- Distant Soft Mountain Ridge -->
+            <path class="mountain-far" d="M0,210 L180,120 L380,195 L610,105 L860,185 L1120,115 L1320,175 L1440,145 L1440,320 L0,320 Z" />
 
-            <!-- Soft Woodland Trees -->
-            <g class="forest-trees">
-                <polygon points="65,195 95,115 125,195" />
-                <polygon points="55,215 95,140 135,215" />
-                <polygon points="125,200 148,135 171,200" />
-                <polygon points="118,220 148,155 178,220" />
-                <polygon points="175,208 192,160 209,208" />
+            <!-- Mid-Ground Rolling Misty Foothills -->
+            <path class="mountain-mid" d="M0,235 Q280,165 560,220 T1120,195 T1440,225 L1440,320 L0,320 Z" />
 
-                <polygon points="1250,205 1272,145 1294,205" />
-                <polygon points="1295,198 1325,120 1355,198" />
-                <polygon points="1285,220 1325,145 1365,220" />
-                <polygon points="1358,204 1384,138 1410,204" />
+            <!-- Left Pine Tree Cluster (Gently Swaying) -->
+            <g class="pine-cluster pine-left">
+                <polygon points="20,295 62,135 104,295" />
+                <polygon points="10,320 62,175 114,320" />
+                <polygon points="82,300 116,165 150,300" />
+                <polygon points="74,320 116,200 158,320" />
+                <polygon points="135,305 162,195 189,305" />
+                <polygon points="180,310 202,220 224,310" />
             </g>
 
-            <!-- Foreground Rolling Meadow Grass -->
-            <path class="hill-front" d="M0,212 Q360,172 740,205 T1440,195 L1440,260 L0,260 Z" />
+            <!-- Right Pine Tree Cluster (Gently Swaying) -->
+            <g class="pine-cluster pine-right">
+                <polygon points="1225,310 1248,215 1271,310" />
+                <polygon points="1265,305 1295,185 1325,305" />
+                <polygon points="1310,300 1348,150 1386,300" />
+                <polygon points="1300,320 1348,190 1396,320" />
+                <polygon points="1368,298 1408,135 1448,298" />
+                <polygon points="1360,320 1408,175 1456,320" />
+            </g>
 
-            <!-- Swaying Grass Tufts -->
+            <!-- Foreground Soft Meadow Slope -->
+            <path class="hill-front" d="M0,268 Q360,225 740,262 T1440,248 L1440,320 L0,320 Z" />
+
+            <!-- Swaying Meadow Grass Blades -->
             <g class="grass-tufts">
-                <path class="grass-blade" d="M260,212 Q255,196 248,190 M262,212 Q264,194 270,188 M265,212 Q272,198 278,194" />
-                <path class="grass-blade" d="M430,202 Q425,186 418,180 M433,202 Q435,185 441,179" />
-                <path class="grass-blade" d="M980,204 Q975,188 968,182 M983,204 Q986,187 992,181" />
-                <path class="grass-blade" d="M1160,198 Q1154,182 1147,176 M1163,198 Q1166,181 1173,175" />
-            </g>
-
-            <!-- Gentle Baby Deer (Fawn) in Open Grass -->
-            <g class="baby-deer" transform="translate(310, 146)">
-                <rect x="20" y="34" width="3.5" height="22" rx="1.7" />
-                <rect x="27" y="35" width="3.2" height="21" rx="1.6" />
-                <rect x="46" y="34" width="3.5" height="22" rx="1.7" />
-                <rect x="53" y="35" width="3.2" height="21" rx="1.6" />
-
-                <ellipse cx="38" cy="28" rx="20" ry="11" />
-                <path class="deer-tail" d="M18,24 Q10,18 13,13 Q18,16 20,23 Z" />
-
-                <circle class="deer-spot" cx="29" cy="25" r="1.4" />
-                <circle class="deer-spot" cx="35" cy="23" r="1.5" />
-                <circle class="deer-spot" cx="42" cy="25" r="1.4" />
-                <circle class="deer-spot" cx="33" cy="29" r="1.3" />
-                <circle class="deer-spot" cx="40" cy="29" r="1.3" />
-
-                <g class="deer-head-group">
-                    <path d="M50,24 L57,7 L64,9 L58,27 Z" />
-                    <ellipse cx="64" cy="7" rx="7.5" ry="5" transform="rotate(-12 64 7)" />
-                    <ellipse cx="70" cy="8" rx="4" ry="2.8" />
-                    <ellipse class="deer-ear" cx="58" cy="1" rx="2.5" ry="6" transform="rotate(-28 58 1)" />
-                    <ellipse class="deer-ear" cx="61" cy="0" rx="2.2" ry="5.5" transform="rotate(-10 61 0)" />
-                </g>
+                <path class="grass-blade" d="M290,265 Q284,246 277,238 M293,265 Q295,244 301,236 M296,265 Q303,249 309,243" />
+                <path class="grass-blade" d="M520,256 Q514,238 507,230 M523,256 Q526,236 532,228" />
+                <path class="grass-blade" d="M920,260 Q914,242 907,234 M923,260 Q926,240 932,232" />
+                <path class="grass-blade" d="M1140,254 Q1134,236 1127,228 M1143,254 Q1146,234 1152,226" />
             </g>
         </svg>
     </div>
 
-    <!-- NAVIGATION -->
+    <!-- ORIGINAL HEADER & NAVIGATION -->
     <header>
         <nav class="navbar">
 
@@ -145,12 +138,11 @@
     ========================================= -->
     <main id="main-portfolio">
 
-        <!-- 1. COMBINED HERO & PROFILE PICTURE -->
+        <!-- 1. HERO & PROFILE PICTURE -->
         <section id="home" class="hero">
 
             <div class="hero-grid">
 
-                <!-- Left Column: Professional Headline, Summary & Social Links -->
                 <div class="hero-content">
 
                     <div class="status-pill">
@@ -213,7 +205,6 @@
 
                 </div>
 
-                <!-- Right Column: Profile Picture -->
                 <div class="hero-profile">
                     <div class="profile-frame">
                         <img
@@ -232,7 +223,7 @@
         </section>
 
 
-        <!-- 2. COMBINED PROFESSIONAL PROFILE & TRACK RECORD -->
+        <!-- 2. ABOUT ME, EDUCATION & EXPERIENCE (3-CARD BENTO REFERENCE LAYOUT) -->
         <section id="profile">
 
             <div class="section-header">
@@ -243,61 +234,121 @@
                 </p>
             </div>
 
-            <!-- Bio Intro Strip -->
-            <div class="profile-intro-banner">
-                <h3>Core Profile &amp; Career Vision</h3>
-                <p>
-                    I am a first-year undergraduate pursuing a <strong>Bachelor of Computer Science (Data Engineering) with Honours</strong> at Universiti Teknologi Malaysia (UTM), Skudai, Johor. Focused on <strong>Python, SQL, C++, and JavaScript</strong>, I am passionate about end-to-end data pipelines, data quality validation, and cloud computing—aiming to build resilient data solutions that improve infrastructure and opportunities in rural areas.
-                </p>
-            </div>
+            <div class="profile-bento-grid">
 
-            <!-- Aligned Equal-Height Two-Column Cards -->
-            <div class="aligned-profile-grid">
-
-                <!-- Left Card: Academic Track Record -->
-                <div class="profile-panel-card">
-                    <div class="panel-card-header">
-                        <span class="pill-badge">EDUCATION TIMELINE</span>
-                        <h3>Academic Track Record</h3>
+                <!-- CARD 1 (LEFT): CORE PROFILE & SCROLLABLE EXPERIENCE & VOLUNTEER -->
+                <div class="glass-card core-vision-card">
+                    <div class="card-pill-header">
+                        <span class="dot-indicator"></span>
+                        CORE PROFILE &amp; CAREER VISION
                     </div>
 
-                    <div class="track-list-aligned">
-                        <div class="track-row">
-                            <span class="track-year">Oct 2026 – Present</span>
-                            <div>
-                                <strong>Universiti Teknologi Malaysia (UTM)</strong>
-                                <p>Bachelor of Computer Science (Data Engineering) with Honours · Active Member of PERSAKA</p>
-                            </div>
+                    <h3>Core Profile &amp; Career Vision</h3>
+
+                    <p class="core-bio-text">
+                        I am a first-year undergraduate pursuing a <strong>Bachelor of Computer Science (Data Engineering) with Honours</strong> at Universiti Teknologi Malaysia (UTM), Skudai, Johor. Focused on <strong>Python, SQL, C++, and JavaScript</strong>, I am passionate about end-to-end data pipelines, data quality validation, and cloud computing—aiming to build resilient data solutions that improve infrastructure and opportunities in rural areas.
+                    </p>
+
+                    <div class="card-inner-divider"></div>
+
+                    <div class="sub-block-header">
+                        <h4>Experience &amp; Volunteer</h4>
+                        <span class="scroll-hint">Scroll ↕</span>
+                    </div>
+
+                    <div class="scrollable-card-body exp-scroll-area">
+                        <div class="exp-item">
+                            <strong>Active Member — PERSAKA (UTM Computing Student Association)</strong>
+                            <span class="exp-date">2026 – Present</span>
+                            <p>Participating in faculty computing programmes, technical workshops, and peer collaboration.</p>
                         </div>
 
-                        <div class="track-row">
-                            <span class="track-year">Jun 2025 – May 2026</span>
-                            <div>
-                                <strong>Kolej Matrikulasi Kedah</strong>
-                                <p>Physical Sciences · Head of Activity Dept, Entrepreneurship Day Committee, 3rd Place State Women Softball</p>
-                            </div>
+                        <div class="exp-item">
+                            <strong>Head of Activity Department — Tutorial Project (Kolej Matrikulasi Kedah)</strong>
+                            <span class="exp-date">2025 – 2026</span>
+                            <p>Planned, coordinated, and facilitated student engagement and academic tutorial activities.</p>
                         </div>
 
-                        <div class="track-row">
-                            <span class="track-year">Mar 2023 – Feb 2025</span>
-                            <div>
-                                <strong>MRSM Pengkalan Chepa</strong>
-                                <p>Pure Science · Exco BADAR, Vice President &amp; Vice Secretary of Young Biologist Club, Chess Club</p>
-                            </div>
+                        <div class="exp-item">
+                            <strong>Committee Volunteer — Entrepreneurship Day (Kolej Matrikulasi Kedah)</strong>
+                            <span class="exp-date">2025 – 2026</span>
+                            <p>Supported event logistics, booth operations, and student entrepreneurship outreach.</p>
+                        </div>
+
+                        <div class="exp-item">
+                            <strong>Exco — Badan Dakwah &amp; Rohani (BADAR), MRSM Pengkalan Chepa</strong>
+                            <span class="exp-date">2023 – 2024</span>
+                            <p>Organised community welfare initiatives, spiritual programmes, and student volunteer drives.</p>
+                        </div>
+
+                        <div class="exp-item">
+                            <strong>Vice President &amp; Vice Secretary — Young Biologist Club, MRSM Pengkalan Chepa</strong>
+                            <span class="exp-date">2023 – 2024</span>
+                            <p>Led club administration, science outreach activities, and peer learning sessions.</p>
                         </div>
                     </div>
                 </div>
 
 
-                <!-- Right Card: Relevant Courses (Sem 1–7 Bubbles) & Scrollable Experience -->
-                <div class="profile-panel-card edu-accent-top">
-
-                    <div class="panel-card-header">
-                        <span class="pill-badge">UTM · 2026 – PRESENT</span>
-                        <h3>Relevant Courses by Semester</h3>
+                <!-- CARD 2 (MIDDLE): SCROLLABLE EDUCATION TIMELINE -->
+                <div class="glass-card timeline-card">
+                    <div class="sub-block-header">
+                        <span class="card-eyebrow">EDUCATION TIMELINE</span>
+                        <span class="scroll-hint">Scroll ↕</span>
                     </div>
 
-                    <!-- Sem 1 to Sem 7 Interactive Bubbles -->
+                    <div class="scrollable-card-body edu-scroll-area">
+                        <div class="vertical-timeline">
+
+                            <div class="v-timeline-item">
+                                <span class="v-node active-node"></span>
+                                <div class="v-timeline-content">
+                                    <h4>Universiti Teknologi Malaysia (UTM)</h4>
+                                    <p class="v-degree">Bachelor of Computer Science (Data Engineering) with Honours</p>
+                                    <span class="v-date-pill">Oct 2026 – Present</span>
+                                    <div class="v-tag-pill">Active Member of PERSAKA</div>
+                                </div>
+                            </div>
+
+                            <div class="v-timeline-item">
+                                <span class="v-node"></span>
+                                <div class="v-timeline-content">
+                                    <h4>Kolej Matrikulasi Kedah</h4>
+                                    <p class="v-degree">Physical Sciences</p>
+                                    <span class="v-date-pill">Jun 2025 – May 2026</span>
+                                    <div class="v-tag-pill">Head of Activity Dept · 3rd Place State Softball</div>
+                                </div>
+                            </div>
+
+                            <div class="v-timeline-item">
+                                <span class="v-node"></span>
+                                <div class="v-timeline-content">
+                                    <h4>MRSM Pengkalan Chepa</h4>
+                                    <p class="v-degree">Pure Science</p>
+                                    <span class="v-date-pill">Mar 2023 – Feb 2025</span>
+                                    <div class="v-tag-pill">Exco BADAR · VP Young Biologist Club</div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Subtle Botanical Corner Accent -->
+                    <svg class="card-botanical-accent" viewBox="0 0 120 90" aria-hidden="true">
+                        <path d="M10,85 Q35,55 45,20" fill="none" stroke="currentColor" stroke-width="1.5" />
+                        <ellipse cx="26" cy="60" rx="10" ry="4.5" transform="rotate(-35 26 60)" />
+                        <ellipse cx="38" cy="42" rx="10" ry="4.5" transform="rotate(-30 38 42)" />
+                        <ellipse cx="47" cy="24" rx="8" ry="4" transform="rotate(-15 47 24)" />
+                        <ellipse cx="42" cy="66" rx="10" ry="4.5" transform="rotate(25 42 66)" />
+                        <ellipse cx="52" cy="49" rx="9" ry="4" transform="rotate(20 52 49)" />
+                    </svg>
+                </div>
+
+
+                <!-- CARD 3 (RIGHT): RELEVANT COURSES BY SEMESTER (SEM 1 - SEM 7) -->
+                <div class="glass-card courses-card">
+                    <span class="card-eyebrow">RELEVANT COURSES BY SEMESTER</span>
+
                     <div class="sem-bubbles" role="tablist" aria-label="Coursework Semesters">
                         <button type="button" class="sem-pill active" onclick="selectSemester(1, this)">Sem 1</button>
                         <button type="button" class="sem-pill" onclick="selectSemester(2, this)">Sem 2</button>
@@ -308,46 +359,17 @@
                         <button type="button" class="sem-pill" onclick="selectSemester(7, this)">Sem 7</button>
                     </div>
 
-                    <!-- Dynamic Semester Course Display -->
-                    <div id="sem-course-display" class="sem-course-box">
-                        <ul class="course-list">
-                            <li>Fundamental Programming Concept (C++)</li>
-                            <li>Data Engineering Ecosystem</li>
-                            <li>Introduction to Cloud Computing</li>
-                            <li>Discrete Structure</li>
-                            <li>Computer System &amp; Organization</li>
-                        </ul>
+                    <div id="sem-course-display" class="sem-course-stack">
+                        <div class="course-pill-item"><span>✦</span> Fundamental Programming Concept (C++)</div>
+                        <div class="course-pill-item"><span>✦</span> Data Engineering Ecosystem</div>
+                        <div class="course-pill-item"><span>✦</span> Introduction to Cloud Computing</div>
+                        <div class="course-pill-item"><span>✦</span> Discrete Structure</div>
+                        <div class="course-pill-item"><span>✦</span> Computer System &amp; Organization</div>
                     </div>
 
-                    <div class="edu-divider"></div>
-
-                    <h4>Experience &amp; Volunteer</h4>
-
-                    <div class="scrollable-exp-box">
-                        <ul class="course-list">
-                            <li>
-                                <strong>Active Member — PERSAKA (UTM Computing Student Association)</strong><br>
-                                <span>2026 – Present · Participating in faculty computing programmes, technical workshops, and peer collaboration.</span>
-                            </li>
-                            <li>
-                                <strong>Head of Activity Department — Tutorial Project (Kolej Matrikulasi Kedah)</strong><br>
-                                <span>2025 – 2026 · Planned, coordinated, and facilitated student engagement and academic tutorial activities.</span>
-                            </li>
-                            <li>
-                                <strong>Committee Volunteer — Entrepreneurship Day (Kolej Matrikulasi Kedah)</strong><br>
-                                <span>2025 – 2026 · Supported event logistics, booth operations, and student entrepreneurship outreach.</span>
-                            </li>
-                            <li>
-                                <strong>Exco — Badan Dakwah &amp; Rohani (BADAR), MRSM Pengkalan Chepa</strong><br>
-                                <span>2023 – 2024 · Organised community welfare initiatives, spiritual programmes, and student volunteer drives.</span>
-                            </li>
-                            <li>
-                                <strong>Vice President &amp; Vice Secretary — Young Biologist Club, MRSM Pengkalan Chepa</strong><br>
-                                <span>2023 – 2024 · Led club administration, science outreach activities, and peer learning sessions.</span>
-                            </li>
-                        </ul>
+                    <div class="card-bottom-footer">
+                        <span class="v-date-pill">UTM · 2026 – Present</span>
                     </div>
-
                 </div>
 
             </div>
@@ -670,13 +692,13 @@
         </section>
 
 
-        <!-- CONTACT -->
+        <!-- CONTACT (FROSTED GLASS PANEL INSPIRED BY REFERENCE) -->
         <section id="contact">
 
             <div class="contact-box">
 
                 <span class="section-tag">
-                    GET IN TOUCH
+                    GET IN TOUCH ✦
                 </span>
 
                 <h2>
@@ -695,7 +717,7 @@
                     <a
                         href="mailto:raniaadlynnazurah@graduate.utm.my"
                         class="btn btn-primary">
-                        Email Me
+                        ✉ Email Me
                     </a>
 
                     <a
@@ -774,7 +796,7 @@
 
 
     <!-- =========================================
-         INTERACTIVE SCRIPTS (DARK MODE, SEMESTERS, SLIDER & ARTIFACTS)
+         INTERACTIVE SCRIPTS
     ========================================= -->
     <script>
         /* --- 1. Theme Toggle (Light / Dark Mode) --- */
@@ -818,16 +840,14 @@
             const courses = semesterCourses[semNum] || [];
 
             if (courses.length > 0) {
-                displayBox.innerHTML = `
-                    <ul class="course-list">
-                        ${courses.map(course => `<li>${course}</li>`).join('')}
-                    </ul>
-                `;
+                displayBox.innerHTML = courses
+                    .map(course => `<div class="course-pill-item"><span>✦</span> ${course}</div>`)
+                    .join('');
             } else {
                 displayBox.innerHTML = `
-                    <p class="sem-empty-msg">
-                        No courses recorded yet for <strong>Semester ${semNum}</strong>. Upcoming subjects will be updated here as I progress through my degree.
-                    </p>
+                    <div class="sem-empty-card">
+                        No courses recorded yet for <strong>Semester ${semNum}</strong>. Upcoming subjects will be updated as I progress through my degree.
+                    </div>
                 `;
             }
         }
