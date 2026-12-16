@@ -19,13 +19,14 @@
 
 <body>
 
-    <!-- AMBIENT FLOATING BACKGROUND SHAPES & PARTICLES -->
+    <!-- DREAMY FOREST, FIREFLIES & BABY DEER AMBIENT BACKGROUND -->
     <div class="bg-decoration" aria-hidden="true">
         <span class="bg-blob blob-1"></span>
         <span class="bg-blob blob-2"></span>
         <span class="bg-blob blob-3"></span>
         <span class="bg-blob blob-4"></span>
 
+        <!-- Drifting Forest Sparkles & Fireflies -->
         <span class="bg-particle p-1">✦</span>
         <span class="bg-particle p-2">◈</span>
         <span class="bg-particle p-3">⬡</span>
@@ -34,6 +35,81 @@
         <span class="bg-particle p-6">{ }</span>
         <span class="bg-particle p-7">✦</span>
         <span class="bg-particle p-8">◈</span>
+
+        <span class="firefly f-1"></span>
+        <span class="firefly f-2"></span>
+        <span class="firefly f-3"></span>
+        <span class="firefly f-4"></span>
+        <span class="firefly f-5"></span>
+        <span class="firefly f-6"></span>
+
+        <!-- Dreamy Forest Meadow & Baby Deer Silhouette -->
+        <svg class="forest-scene" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+            <!-- Distant Misty Forest Hills -->
+            <path class="hill-back" d="M0,185 Q240,125 520,175 T1040,160 T1440,180 L1440,260 L0,260 Z" />
+
+            <!-- Soft Woodland Trees (Left & Right Framing) -->
+            <g class="forest-trees">
+                <!-- Left Pine Cluster -->
+                <polygon points="65,195 95,115 125,195" />
+                <polygon points="55,215 95,140 135,215" />
+                <polygon points="125,200 148,135 171,200" />
+                <polygon points="118,220 148,155 178,220" />
+                <polygon points="175,208 192,160 209,208" />
+
+                <!-- Right Pine Cluster -->
+                <polygon points="1250,205 1272,145 1294,205" />
+                <polygon points="1295,198 1325,120 1355,198" />
+                <polygon points="1285,220 1325,145 1365,220" />
+                <polygon points="1358,204 1384,138 1410,204" />
+            </g>
+
+            <!-- Foreground Rolling Meadow Grass -->
+            <path class="hill-front" d="M0,212 Q360,172 740,205 T1440,195 L1440,260 L0,260 Z" />
+
+            <!-- Swaying Grass Tufts -->
+            <g class="grass-tufts">
+                <path class="grass-blade" d="M260,212 Q255,196 248,190 M262,212 Q264,194 270,188 M265,212 Q272,198 278,194" />
+                <path class="grass-blade" d="M430,202 Q425,186 418,180 M433,202 Q435,185 441,179" />
+                <path class="grass-blade" d="M980,204 Q975,188 968,182 M983,204 Q986,187 992,181" />
+                <path class="grass-blade" d="M1160,198 Q1154,182 1147,176 M1163,198 Q1166,181 1173,175" />
+            </g>
+
+            <!-- Gentle Baby Deer (Fawn) in Open Grass -->
+            <g class="baby-deer" transform="translate(310, 146)">
+                <!-- Back & Front Legs -->
+                <rect x="20" y="34" width="3.5" height="22" rx="1.7" />
+                <rect x="27" y="35" width="3.2" height="21" rx="1.6" />
+                <rect x="46" y="34" width="3.5" height="22" rx="1.7" />
+                <rect x="53" y="35" width="3.2" height="21" rx="1.6" />
+
+                <!-- Fawn Body -->
+                <ellipse cx="38" cy="28" rx="20" ry="11" />
+
+                <!-- Fawn Tail (Wags gently) -->
+                <path class="deer-tail" d="M18,24 Q10,18 13,13 Q18,16 20,23 Z" />
+
+                <!-- Fawn Spots (Soft Cream/Latte) -->
+                <circle class="deer-spot" cx="29" cy="25" r="1.4" />
+                <circle class="deer-spot" cx="35" cy="23" r="1.5" />
+                <circle class="deer-spot" cx="42" cy="25" r="1.4" />
+                <circle class="deer-spot" cx="33" cy="29" r="1.3" />
+                <circle class="deer-spot" cx="40" cy="29" r="1.3" />
+
+                <!-- Animated Neck & Head -->
+                <g class="deer-head-group">
+                    <!-- Neck -->
+                    <path d="M50,24 L57,7 L64,9 L58,27 Z" />
+                    <!-- Head -->
+                    <ellipse cx="64" cy="7" rx="7.5" ry="5" transform="rotate(-12 64 7)" />
+                    <!-- Snout -->
+                    <ellipse cx="70" cy="8" rx="4" ry="2.8" />
+                    <!-- Delicate Ears -->
+                    <ellipse class="deer-ear" cx="58" cy="1" rx="2.5" ry="6" transform="rotate(-28 58 1)" />
+                    <ellipse class="deer-ear" cx="61" cy="0" rx="2.2" ry="5.5" transform="rotate(-10 61 0)" />
+                </g>
+            </g>
+        </svg>
     </div>
 
     <!-- NAVIGATION -->
@@ -44,16 +120,21 @@
                 rania adlyn<span>.</span>
             </a>
 
-            <ul class="nav-links">
-                <li><a href="#about" onclick="showMainView()">Profile</a></li>
-                <li><a href="#journey" onclick="showMainView()">Journey</a></li>
-                <li><a href="#skills" onclick="showMainView()">Skills</a></li>
-                <li><a href="#projects" onclick="showMainView()">Projects</a></li>
-                <li><a href="#artifacts" onclick="showMainView()">Artifacts</a></li>
-                <li><a href="#learning-summary" onclick="showMainView()">Learning</a></li>
-                <li><a href="#acknowledgements" onclick="showMainView()">Credits</a></li>
-                <li><a href="#contact" onclick="showMainView()">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#profile" onclick="showMainView()">Profile</a></li>
+                    <li><a href="#skills" onclick="showMainView()">Skills</a></li>
+                    <li><a href="#projects" onclick="showMainView()">Projects</a></li>
+                    <li><a href="#artifacts" onclick="showMainView()">Artifacts</a></li>
+                    <li><a href="#learning-summary" onclick="showMainView()">Learning</a></li>
+                    <li><a href="#acknowledgements" onclick="showMainView()">Credits</a></li>
+                    <li><a href="#contact" onclick="showMainView()">Contact</a></li>
+                </ul>
+
+                <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Switch Light / Dark Mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+            </div>
 
         </nav>
     </header>
@@ -64,12 +145,12 @@
     ========================================= -->
     <main id="main-portfolio">
 
-        <!-- 1. INTRODUCTION: COMBINED HERO & PROFILE PICTURE -->
+        <!-- 1. COMBINED HERO & PROFILE PICTURE -->
         <section id="home" class="hero">
 
             <div class="hero-grid">
 
-                <!-- Left Column: Professional Headline, Summary & Profile Links -->
+                <!-- Left Column: Professional Headline, Summary & Social Links -->
                 <div class="hero-content">
 
                     <div class="status-pill">
@@ -108,13 +189,16 @@
 
                     </div>
 
-                    <!-- Direct Links: GitHub, LinkedIn & Email -->
+                    <!-- Direct Links: GitHub, LinkedIn, Instagram & Email -->
                     <div class="hero-socials">
                         <a href="https://github.com/raniaadlyn" target="_blank" rel="noopener noreferrer" class="social-chip">
-                            GitHub Profile ↗
+                            GitHub ↗
                         </a>
                         <a href="https://www.linkedin.com/in/raniaadlyn" target="_blank" rel="noopener noreferrer" class="social-chip">
-                            LinkedIn Profile ↗
+                            LinkedIn ↗
+                        </a>
+                        <a href="https://www.instagram.com/rnia_lynn?fqnt=dGRndDUwZ3Buc2hj" target="_blank" rel="noopener noreferrer" class="social-chip">
+                            Instagram ↗
                         </a>
                         <a href="mailto:raniaadlynnazurah@graduate.utm.my" class="social-chip">
                             Email ✉
@@ -129,7 +213,7 @@
 
                 </div>
 
-                <!-- Right Column: Suitable Profile Picture -->
+                <!-- Right Column: Profile Picture -->
                 <div class="hero-profile">
                     <div class="profile-frame">
                         <img
@@ -148,20 +232,20 @@
         </section>
 
 
-        <!-- 2. CORE INFORMATION & SCROLLABLE EXPERIENCE CARD -->
-        <section id="about">
+        <!-- 2. COMBINED PROFESSIONAL PROFILE & TRACK RECORD -->
+        <section id="profile">
 
             <div class="section-header">
-                <span class="section-tag">PROFESSIONAL PROFILE</span>
-                <h2>About Me &amp; Academic Background</h2>
+                <span class="section-tag">PROFESSIONAL PROFILE &amp; TRACK RECORD</span>
+                <h2>About Me, Education &amp; Experience</h2>
                 <p class="section-description">
-                    Programme details, roles, technical interests, coursework, and experience.
+                    Academic background, career vision, relevant coursework, and leadership journey in one view.
                 </p>
             </div>
 
             <div class="about-grid">
 
-                <!-- Left: Core Summary, Role & Interests -->
+                <!-- Left: Core Vision & Compact Education Track Record -->
                 <div class="about-text">
 
                     <h3>Core Profile &amp; Career Vision</h3>
@@ -172,16 +256,37 @@
                     </p>
 
                     <p>
-                        <strong>Current Roles &amp; Involvement:</strong> Active member of <strong>PERSAKA</strong> (UTM Computing Student Association) and collaborative project contributor within Section 04 (Group 10), engaging in technical workshops, industry talks, and field visits.
+                        <strong>Technical Interests &amp; Mission:</strong> Focused on <strong>Python, SQL, C++, and JavaScript</strong>, with strong interests in end-to-end data pipelines, data quality validation, and cloud computing—aiming to build resilient data solutions that improve infrastructure and opportunities in rural areas.
                     </p>
 
-                    <p>
-                        <strong>Technical Skills &amp; Interests:</strong> Focused on <strong>Python, SQL, C++, and JavaScript</strong>, with strong academic interests in end-to-end data pipelines, data quality management, database architecture, and cloud computing.
-                    </p>
+                    <!-- Compact Education & Academic Track Record -->
+                    <div class="compact-track-record">
+                        <h4>Academic Track Record</h4>
 
-                    <p>
-                        <strong>Mission:</strong> My long-term goal is to become a Data Engineer who designs resilient, accessible data systems that support decision-making and improve infrastructure and opportunities in rural areas.
-                    </p>
+                        <div class="track-row">
+                            <span class="track-year">Oct 2026 – Present</span>
+                            <div>
+                                <strong>Universiti Teknologi Malaysia (UTM)</strong>
+                                <p>B.Sc. Computer Science (Data Engineering) with Honours · Active Member of PERSAKA</p>
+                            </div>
+                        </div>
+
+                        <div class="track-row">
+                            <span class="track-year">Jun 2025 – May 2026</span>
+                            <div>
+                                <strong>Kolej Matrikulasi Kedah · CGPA: 4.00</strong>
+                                <p>Physical Sciences · Head of Activity Dept, Entrepreneurship Day Committee, 3rd Place State Women Softball</p>
+                            </div>
+                        </div>
+
+                        <div class="track-row">
+                            <span class="track-year">Mar 2023 – Feb 2025</span>
+                            <div>
+                                <strong>MARA Junior Science College (MRSM) · SPM: 8A 1B+</strong>
+                                <p>Pure Science · Exco BADAR, Vice President &amp; Vice Secretary of Young Biologist Club, Chess Club</p>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
 
@@ -245,119 +350,6 @@
                                 <span>2023 – 2024 · Led club administration, science outreach activities, and peer learning sessions.</span>
                             </li>
                         </ul>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- JOURNEY & TIMELINE -->
-        <section id="journey">
-
-            <div class="section-header">
-                <span class="section-tag">TRACK RECORD</span>
-                <h2>Education, Leadership &amp; Experience</h2>
-                <p class="section-description">
-                    Academic milestones, co-curricular leadership roles, and achievements.
-                </p>
-            </div>
-
-            <div class="timeline">
-
-                <!-- UTM -->
-                <div class="timeline-item">
-
-                    <div class="timeline-date">
-                        Oct 2026 – Present
-                    </div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-category">
-                            HIGHER EDUCATION · PRESENT
-                        </span>
-
-                        <h3>
-                            Universiti Teknologi Malaysia (UTM)
-                        </h3>
-
-                        <p class="timeline-subtitle">
-                            Bachelor of Computer Science (Data Engineering) with Honours
-                        </p>
-
-                        <ul class="timeline-list">
-                            <li>Active Member of PERSAKA (UTM Computing Student Association)</li>
-                            <li>Building foundations in Data Engineering Ecosystem, C++, Cloud Computing, and Computer Systems</li>
-                        </ul>
-
-                    </div>
-
-                </div>
-
-
-                <!-- KOLEJ MATRIKULASI KEDAH -->
-                <div class="timeline-item">
-
-                    <div class="timeline-date">
-                        Jun 2025 – May 2026
-                    </div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-category">
-                            MATRICULATION · GRADE: 4.00
-                        </span>
-
-                        <h3>
-                            Kolej Matrikulasi Kedah
-                        </h3>
-
-                        <p class="timeline-subtitle">
-                            Physical Sciences
-                        </p>
-
-                        <ul class="timeline-list">
-                            <li>Head of Activity Department for tutorial project</li>
-                            <li>Active member in tutorial for Entrepreneurship Day</li>
-                            <li>3rd place in Women Softball Competition (State Level)</li>
-                        </ul>
-
-                    </div>
-
-                </div>
-
-
-                <!-- MRSM -->
-                <div class="timeline-item">
-
-                    <div class="timeline-date">
-                        Mar 2023 – Feb 2025
-                    </div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-category">
-                            SECONDARY EDUCATION · SPM 2024: 8A 1B+
-                        </span>
-
-                        <h3>
-                            MARA Junior Science College (MRSM)
-                        </h3>
-
-                        <p class="timeline-subtitle">
-                            Pure Science
-                        </p>
-
-                        <ul class="timeline-list">
-                            <li>Exco, Badan Dakwah &amp; Rohani (BADAR) (2023/2024)</li>
-                            <li>Vice Secretary, Young Biologist Club (2024)</li>
-                            <li>Vice President, Young Biologist Club (2023)</li>
-                            <li>Member of Chess Club (2023/2024)</li>
-                        </ul>
-
                     </div>
 
                 </div>
@@ -653,7 +645,7 @@
                     <h3>Academic Guidance &amp; Collaboration</h3>
                     <ul class="timeline-list">
                         <li><strong>Universiti Teknologi Malaysia (UTM):</strong> Faculty of Computing lecturers and academic advisors for guidance throughout Data Engineering Ecosystem and foundational courses.</li>
-                        <li><strong>Team Members (Section 04 · Group 10):</strong> Collaborative teammates who contributed to the Public Health England case study, Design Thinking prototype, and group presentations.</li>
+                        <li><strong>Team Members (Section 04 · Group 10 — Logic Labs):</strong> Collaborative teammates who contributed to the Lazada 11.11 lifecycle video, Public Health England case study, and Design Thinking prototype.</li>
                         <li><strong>Industry Speakers &amp; Host Organisations:</strong> Professionals—including Dr Zahari Othman (CenT-TI)—who shared valuable insights during our industry talks and visits.</li>
                     </ul>
                 </div>
@@ -661,9 +653,9 @@
                 <div class="ack-card">
                     <h3>Reference Sources &amp; Tools</h3>
                     <ul class="timeline-list">
-                        <li><strong>Case Study Evidence:</strong> UK Government / Public Health England (PHE) official reporting statement on COVID-19 Excel record limitations (<em>gov.uk</em>).</li>
+                        <li><strong>Case Study Evidence:</strong> UK Government / Public Health England (PHE) official reporting statement on COVID-19 Excel record limitations (<em>gov.uk</em>), plus Lazada Group &amp; Alibaba Cloud architecture references.</li>
                         <li><strong>Core Literature:</strong> <em>Fundamentals of Data Engineering</em> by Joe Reis &amp; Matt Housley (Data Engineering Lifecycle &amp; Undercurrents framework).</li>
-                        <li><strong>Design &amp; Hosting Tools:</strong> Built with semantic HTML5 &amp; CSS3, Google Fonts (<em>Lora</em> &amp; <em>Plus Jakarta Sans</em>), Figma, Canva, and hosted via GitHub Pages.</li>
+                        <li><strong>Design &amp; Hosting Tools:</strong> Built with semantic HTML5 &amp; CSS3, Google Fonts (<em>Lora</em> &amp; <em>Plus Jakarta Sans</em>), Canva, Figma, Google Vids, and hosted via GitHub Pages.</li>
                     </ul>
                 </div>
 
@@ -714,6 +706,14 @@
                         rel="noopener noreferrer"
                         class="btn btn-secondary">
                         GitHub ↗
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/rnia_lynn?fqnt=dGRndDUwZ3Buc2hj"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-secondary">
+                        Instagram ↗
                     </a>
 
                 </div>
@@ -770,9 +770,26 @@
 
 
     <!-- =========================================
-         SUB-PAGE DATA, EVIDENCE & REFLECTION SCRIPT
+         DARK MODE & ARTIFACT SUB-PAGE SCRIPT
     ========================================= -->
     <script>
+        /* --- Theme Toggle (Light / Dark Mode) --- */
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+
+        if (localStorage.getItem('portfolio-theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeIcon.textContent = '☀️';
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            themeIcon.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+        });
+
+        /* --- Artifact Sub-Page Data --- */
         const artifactData = {
             'design-thinking': {
                 tag: 'UI/UX & PROTOTYPING',
@@ -1006,7 +1023,6 @@
                         links: [
                             { text: 'View Certificate PDF →', url: 'artifacts/certificate-aws.pdf' }
                         ]
-                        /* No reflection object here — renders cleanly without reflection section */
                     }
                 ]
             }
@@ -1029,7 +1045,7 @@
                                 src="${item.image}"
                                 alt="${item.title}"
                                 class="detail-photo"
-                                onerror="this.src='https://placehold.co/800x520/F5ECE4/6B4C3B?text=${encodeURIComponent(item.title)}'"
+                                onerror="this.src='https://placehold.co/800x450/F5ECE4/6B4C3B?text=${encodeURIComponent(item.title)}'"
                             >
                         </div>
 
