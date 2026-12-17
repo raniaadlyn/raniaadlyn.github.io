@@ -836,29 +836,29 @@
     ========================================= -->
     <script>
         /* --- 1. Theme Toggle (Light / Dark Mode) --- */
-        const themeToggleBtn = document.getElementById('theme-toggle');
-        const themeIcon = document.getElementById('theme-icon');
+        const themeToggleBtn = document.getElementById("theme-toggle");
+        const themeIcon = document.getElementById("theme-icon");
 
-        if (localStorage.getItem('portfolio-theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-            themeIcon.textContent = '☀️';
+        if (localStorage.getItem("portfolio-theme") === "dark") {
+            document.body.classList.add("dark-mode");
+            themeIcon.textContent = "☀️";
         }
 
-        themeToggleBtn.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            themeIcon.textContent = isDark ? '☀️' : '🌙';
-            localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+        themeToggleBtn.addEventListener("click", function () {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            themeIcon.textContent = isDark ? "☀️" : "🌙";
+            localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
         });
 
         /* --- 2. Semester 1 to 7 Course Selector --- */
         const semesterCourses = {
             1: [
-                'Fundamental Programming Concept (C++)',
-                'Data Engineering Ecosystem',
-                'Introduction to Cloud Computing',
-                'Discrete Structure',
-                'Computer System & Organization'
+                "Fundamental Programming Concept (C++)",
+                "Data Engineering Ecosystem",
+                "Introduction to Cloud Computing",
+                "Discrete Structure",
+                "Computer System & Organization"
             ],
             2: [],
             3: [],
@@ -869,22 +869,25 @@
         };
 
         function selectSemester(semNum, btnElement) {
-            document.querySelectorAll('.sem-pill').forEach(pill => pill.classList.remove('active'));
-            btnElement.classList.add('active');
+            document.querySelectorAll(".sem-pill").forEach(function (pill) {
+                pill.classList.remove("active");
+            });
+            btnElement.classList.add("active");
 
-            const displayBox = document.getElementById('sem-course-display');
+            const displayBox = document.getElementById("sem-course-display");
             const courses = semesterCourses[semNum] || [];
 
             if (courses.length > 0) {
                 displayBox.innerHTML = courses
-                    .map(course => `<div class="course-pill-item"><span>✦</span> ${course}</div>`)
-                    .join('');
+                    .map(function (course) {
+                        return "<div class=\"course-pill-item\"><span>✦</span> " + course + "</div>";
+                    })
+                    .join("");
             } else {
-                displayBox.innerHTML = `
-                    <div class="sem-empty-card">
-                        No courses recorded yet for <strong>Semester ${semNum}</strong>. Upcoming subjects will be updated as I progress through my degree.
-                    </div>
-                `;
+                displayBox.innerHTML =
+                    "<div class=\"sem-empty-card\">No courses recorded yet for <strong>Semester " +
+                    semNum +
+                    "</strong>. Upcoming subjects will be updated as I progress through my degree.</div>";
             }
         }
 
@@ -892,52 +895,346 @@
         let showAllArtifacts = false;
 
         function slideArtifacts(direction) {
-            const track = document.getElementById('artifact-track');
-            track.scrollBy({ left: direction * 340, behavior: 'smooth' });
+            const track = document.getElementById("artifact-track");
+            track.scrollBy({ left: direction * 340, behavior: "smooth" });
         }
 
         function toggleArtifactsLayout() {
-            const track = document.getElementById('artifact-track');
-            const toggleBtn = document.getElementById('toggle-artifacts-view');
-            const arrows = document.getElementById('slider-arrows');
+            const track = document.getElementById("artifact-track");
+            const toggleBtn = document.getElementById("toggle-artifacts-view");
+            const arrows = document.getElementById("slider-arrows");
 
             showAllArtifacts = !showAllArtifacts;
 
             if (showAllArtifacts) {
-                track.classList.remove('artifact-slider');
-                track.classList.add('artifact-grid-all');
-                arrows.classList.add('hidden');
-                toggleBtn.textContent = 'Carousel View ↔';
+                track.classList.remove("artifact-slider");
+                track.classList.add("artifact-grid-all");
+                arrows.classList.add("hidden");
+                toggleBtn.textContent = "Carousel View ↔";
             } else {
-                track.classList.remove('artifact-grid-all');
-                track.classList.add('artifact-slider');
-                arrows.classList.remove('hidden');
-                toggleBtn.textContent = 'Show All (7) ⊞';
+                track.classList.remove("artifact-grid-all");
+                track.classList.add("artifact-slider");
+                arrows.classList.remove("hidden");
+                toggleBtn.textContent = "Show All (7) ⊞";
             }
         }
 
         /* --- 4. Artifact Sub-Page Data --- */
         const artifactData = {
-            'design-thinking': {
-                tag: 'UI/UX & PROTOTYPING',
-                title: 'Design Thinking and Figma Project',
-                description: 'Human-centred problem solving, user research, wireframing, and interactive prototyping in Figma.',
+            "design-thinking": {
+                tag: "UI/UX & PROTOTYPING",
+                title: "Design Thinking and Figma Project",
+                description: "Human-centred problem solving, user research, wireframing, and interactive prototyping in Figma.",
                 items: [
                     {
-                        badge: 'DESIGN THINKING · FIGMA PROTOTYPE',
-                        title: 'Community & Student Digital Solution Prototype',
-                        image: 'images/design-thinking-1.jpg',
+                        badge: "DESIGN THINKING · FIGMA PROTOTYPE",
+                        title: "Community & Student Digital Solution Prototype",
+                        image: "images/design-thinking-1.jpg",
                         details: [
-                            { label: 'Problem', text: 'Users struggled with fragmented information access and unintuitive navigation when tracking schedules and resources.' },
-                            { label: 'Proposed Idea', text: 'Designed a clean, centralised mobile-first interface prioritising quick task discovery, clear visual hierarchy, and accessibility.' },
-                            { label: 'My Contribution', text: 'Led user empathy interviews, structured the user flow, designed key interactive frames in Figma, and conducted peer usability testing.' }
+                            { label: "Problem", text: "Users struggled with fragmented information access and unintuitive navigation when tracking schedules and resources." },
+                            { label: "Proposed Idea", text: "Designed a clean, centralised mobile-first interface prioritising quick task discovery, clear visual hierarchy, and accessibility." },
+                            { label: "My Contribution", text: "Led user empathy interviews, structured the user flow, designed key interactive frames in Figma, and conducted peer usability testing." }
                         ],
                         links: [
-                            { text: 'Open Figma Prototype ↗', url: 'https://www.figma.com/' },
-                            { text: 'View Project Report PDF →', url: 'artifacts/design-thinking.pdf' }
+                            { text: "Open Figma Prototype ↗", url: "https://www.figma.com/" },
+                            { text: "View Project Report PDF →", url: "artifacts/design-thinking.pdf" }
                         ],
                         reflection: {
-                            summary: 'I collaborated with my team to translate user pain points into a low- and high-fidelity Figma prototype, contributing directly to wireframing, component consistency, and user feedback synthesis.',
-                            concept: 'Applies user-centric design and data-driven UX principles—structuring clean input forms and intuitive dashboards so downstream data collection is accurate and friction-free.',
-                            challenge: 'Balancing feature richness with interface simplicity was challenging; early wireframes felt cluttered until we prioritised core user journeys through iterative feedback.',
-                            improvement: '
+                            summary: "I collaborated with my team to translate user pain points into a low- and high-fidelity Figma prototype, contributing directly to wireframing, component consistency, and user feedback synthesis.",
+                            concept: "Applies user-centric design and data-driven UX principles—structuring clean input forms and intuitive dashboards so downstream data collection is accurate and friction-free.",
+                            challenge: "Balancing feature richness with interface simplicity was challenging; early wireframes felt cluttered until we prioritised core user journeys through iterative feedback.",
+                            improvement: "Next, I plan to conduct A/B usability testing with a larger sample of students and connect the prototype schema to a real backend database."
+                        }
+                    }
+                ]
+            },
+            "industry-talk": {
+                tag: "SEMINARS & TALKS",
+                title: "Industry Talk",
+                description: "Posters, session notes, key lessons, and connections to real-world data engineering practice.",
+                items: [
+                    {
+                        badge: "INDUSTRY TALK 01",
+                        title: "Creative Thinking & Higher Order Thinking Skills (HOTS)",
+                        image: "images/industry-talk-1.jpg",
+                        details: [
+                            { label: "Speaker", text: "Dr Zahari Othman — Director, Center for Teaching Thinking & Innovation (CenT-TI)." },
+                            { label: "Topic & Focus", text: "Creative Thinking, Higher Order Thinking Skills (HOTS), analytical reasoning, and innovative problem-solving frameworks." },
+                            { label: "Key Lessons", text: "Learned how critical evaluation, divergent thinking, and structured questioning help break down complex, ambiguous problems rather than relying solely on routine memorisation." },
+                            { label: "Connection to Data Engineering", text: "Data engineers rely heavily on HOTS when designing data architectures, diagnosing pipeline bottlenecks, evaluating data quality trade-offs, and creating innovative solutions for rural communities." }
+                        ],
+                        links: [
+                            { text: "View PDF →", url: "artifacts/industry-talk-1.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Attended the Creative Thinking session led by Dr Zahari Othman (Director of CenT-TI) and documented key frameworks on Higher Order Thinking Skills (HOTS) and structured innovation.",
+                            concept: "Connects directly to analytical problem-solving, data modelling, and system architecture—where evaluating multiple pipeline designs and anticipating edge cases requires higher-order critical thinking.",
+                            challenge: "Shifting from conventional linear thinking to divergent, multi-perspective problem framing during interactive exercises required deliberate mental flexibility.",
+                            improvement: "I will actively apply HOTS questioning techniques (analysing, evaluating, and creating) when scoping future data engineering datasets and rural community solutions."
+                        }
+                    },
+                    {
+                        badge: "INDUSTRY TALK 02 · S04-G10",
+                        title: "Case Study: ORTECH — Analytics Engineering & Project Management",
+                        image: "images/industry-talk-2.jpg",
+                        details: [
+                            {
+                                label: "Speaker",
+                                text: "Muhammad Haziq Norazmi — Manager, Analytics Engineering at OR Technologies Sdn Bhd (ORTECH). Started as a Data Analytics Consultant (July 2018), progressed to Senior Data Analytics Consultant (2019), and Manager (2021). Certified in Alteryx & Tableau; holds qualifications in Mathematics with Statistics (Universiti Selangor) and Electrical System Engineering (Universiti Malaysia Perlis)."
+                            },
+                            {
+                                label: "About ORTECH",
+                                text: "Malaysian technology company established in 2006 specialising in analytics engineering, data engineering, AI, data lakehouse architecture, data governance, and analytics automation for businesses and government organisations."
+                            },
+                            {
+                                label: "8-Step Data Engineering Project Workflow",
+                                text: "01 Engage → 02 Award → 03 Kickoff → 04 Discovery → 05 Plan → 06 Build → 07 Validate → 08 Closing."
+                            },
+                            {
+                                label: "Project Management Lifecycle",
+                                text: "Covers Initiation, Planning, Executing, Monitoring and Controlling, and Closing—ensuring scope, schedule, budget, resources, risks, and stakeholder approvals stay aligned."
+                            },
+                            {
+                                label: "Team & Lecturer",
+                                text: "Section 4, Group 10 (Rania Adlyn Nazurah, Muhammad Firdaus, Khadijah Al-Bakir) · Lecturer: Prof. Madya Dr. Mohd Shahizan Othman (UTM, Nov 24, 2026)."
+                            }
+                        ],
+                        links: [
+                            { text: "View Report PDF →", url: "artifacts/S04-G10.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Attending this talk gave me clear direction on how to succeed in my computer science degree and survive in the industry over the next three years. First, I will build strong foundations through coursework, self-learning, and hands-on projects in SQL, Python, and cloud platforms.",
+                            concept: "Understanding ORTECH’s eight-stage project workflow alongside the five Project Management phases (Initiation, Planning, Executing, Monitoring & Controlling, and Closing) showed how analytics engineering relies on structured discovery, validation, and governance—not just building pipelines.",
+                            challenge: "Realising that technical skills alone are not enough to deliver enterprise data projects; strong communication, requirement discovery (ask before design), and project management to handle timelines and risks are equally vital to survive in this field.",
+                            improvement: "I plan to earn industry-recognised certifications such as cloud data engineering credentials before graduating, combine continuous upskilling with real-world internships, and graduate as an industry-ready data engineer while staying flexible for roles like data analyst or analytics engineer."
+                        }
+                    }
+                ]
+            },
+            "industry-visit": {
+                tag: "FIELD EXPOSURE",
+                title: "Industry Visit",
+                description: "Approved photographs, field observations, visit reports, and professional lessons from industry tours.",
+                items: [
+                    {
+                        badge: "INDUSTRY VISIT 01",
+                        title: "Industry Visit 1: Technology & Operations Centre",
+                        image: "images/industry-visit-1.jpg",
+                        details: [
+                            { label: "Evidence & Report", text: "Approved group photographs and formal post-visit observation report." },
+                            { label: "Key Observations", text: "Observed cross-functional engineering teams collaborating via agile boards, version-controlled repositories, and live system monitoring dashboards." },
+                            { label: "Professional Lessons", text: "Saw firsthand how clear technical documentation, teamwork, and proactive communication are just as vital as coding skills." }
+                        ],
+                        links: [
+                            { text: "View Visit 1 Report PDF →", url: "artifacts/industry-visit-1.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Participated in Industry Visit 1, captured approved documentation, and authored a structured report analysing workplace workflows and engineering culture.",
+                            concept: "Observed real-world software lifecycle practices, version control discipline (Git), and operational monitoring in a live environment.",
+                            challenge: "Connecting high-level facility tours to specific backend data workflows required asking targeted questions during the Q&A segment.",
+                            improvement: "In upcoming visits, I will focus my questions on how the organisation handles data security, backups, and rural/remote connectivity."
+                        }
+                    },
+                    {
+                        badge: "INDUSTRY VISIT 02",
+                        title: "Industry Visit 2: Digital Innovation & Data Infrastructure",
+                        image: "images/industry-visit-2.jpg",
+                        details: [
+                            { label: "Evidence & Report", text: "Approved visit photographs, field notes, and comprehensive visit reflection report." },
+                            { label: "Key Observations", text: "Learned how enterprise infrastructure supports high-availability services and data-driven decision-making across regions." },
+                            { label: "Professional Lessons", text: "Appreciated the value of continuous upskilling, adaptability, and ethical responsibility when managing user and public data." }
+                        ],
+                        links: [
+                            { text: "View Visit 2 Report PDF →", url: "artifacts/industry-visit-2.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Documented technical observations from Industry Visit 2 and reflected on how enterprise digital systems scale reliably.",
+                            concept: "Reinforced concepts from Computer System & Organization and Cloud Computing—specifically server reliability, networking, and data storage.",
+                            challenge: "Synthesising diverse operational details from multiple departments into a concise, structured report required careful organisation.",
+                            improvement: "I plan to map out a system architecture diagram in my next visit report to visually illustrate how data moves across the host company."
+                        }
+                    }
+                ]
+            },
+            "lifecycle-video": {
+                tag: "MULTIMEDIA PRESENTATION · LAZADA 11.11 CASE STUDY",
+                title: "Data Engineering Lifecycle Video",
+                description: "4:30 group presentation examining the Data Engineering Lifecycle across Lazada’s 11.11 Mega-Sale ecosystem, with my dedicated 75-second segment on Stage 3 (Ingestion) and Stage 4 (Transformation).",
+                items: [
+                    {
+                        badge: "YOUTUBE VIDEO PRESENTATION · MEMBER 2 (STAGES 3 & 4)",
+                        title: "Lazada 11.11 Mega-Sale: Data Engineering Lifecycle (Ingestion & Transformation)",
+                        image: "images/lifecycle-video-thumb.jpg",
+                        details: [
+                            { label: "Project & Role", text: "3-member group video (4:30 runtime) analysing Lazada’s 11.11 e-commerce ecosystem. As Member 2 (~75s segment), I designed and narrated Stage 03 (Data Ingestion) and Stage 04 (Data Transformation)." },
+                            { label: "Stage 03 — Hybrid Ingestion", text: "Contrasted Lazada’s Hot Path (Apache Kafka → Apache Flink at ~80ms latency to prevent flash-sale overselling) with its Cold Path (24-hour scheduled ETL into a staging warehouse for overnight seller payouts and daily revenue reporting)." },
+                            { label: "Stage 04 — 4-Step Transformation", text: "Demonstrated turning raw uncleaned JSON logs (raw_events.log) into verified production analytics tables (lazada_prod.order_analytics) via Filter (bot/null removal), Deduplicate (event fingerprinting), Standardize (SGD/THB → MYR & UTC+8), and Enrich/Join." },
+                            { label: "Production & Tools", text: "Designed in Canva (16:9 widescreen, Deep Navy & Lazada Orange branding with webcam safe zone) and edited in Google Vids using staggered animations, muted AI/stock B-roll cutaways, and human voice narration." }
+                        ],
+                        links: [
+                            { text: "Watch on YouTube ↗", url: "https://youtu.be/srDxe3DwI0M" }
+                        ],
+                        reflection: {
+                            summary: "Designed the Stage 03 (Ingestion) and Stage 04 (Transformation) visuals and narrated a 75-second segment explaining how Lazada processes high-velocity 11.11 mega-sale events into trusted analytics tables.",
+                            concept: "Applied the Reis & Housley Data Engineering Lifecycle framework—specifically hybrid streaming vs. batch ingestion architectures (Apache Kafka & Flink vs. scheduled ETL) and automated schema/currency/timezone quality gates.",
+                            challenge: "Fitting dense technical pipelines, raw JSON log examples, and a 4-step transformation engine into a strict 75-second runtime without overwhelming viewers required concise visual hierarchy and staggered slide animations.",
+                            improvement: "As a next step, I plan to build a small Python script simulating the 4-step transformation pipeline (filtering bot records, deduplicating double-clicks, and converting currencies to MYR) on sample e-commerce JSON logs."
+                        }
+                    }
+                ]
+            },
+            "data-acquisition": {
+                tag: "DATA PIPELINE & QUALITY",
+                title: "Data Acquisition Work",
+                description: "Dataset selection, collection methodology, tools used, data quality checks, and cleaned output.",
+                items: [
+                    {
+                        badge: "DATA ACQUISITION PROJECT",
+                        title: "Structured Dataset Collection & Quality Validation",
+                        image: "images/data-acquisition-1.jpg",
+                        details: [
+                            { label: "Dataset & Collection Method", text: "Collected structured public datasets using programmatic/automated retrieval and CSV exports, focusing on socioeconomic and regional indicators." },
+                            { label: "Tools Used", text: "Python, SQL, Microsoft Excel, and VS Code for extraction, inspection, schema formatting, and exploratory validation." },
+                            { label: "Data Quality & Output", text: "Handled missing/null values, standardised date and text formats, removed duplicate records, and produced a clean, analysis-ready CSV/SQL table." }
+                        ],
+                        links: [
+                            { text: "View Data Acquisition Report & Output PDF →", url: "artifacts/data-acquisition.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Acquired, cleaned, and validated a raw multi-attribute dataset, transforming inconsistent source records into a structured, reliable output table.",
+                            concept: "Applied core Ingestion and Transformation practices—specifically schema enforcement, deduplication, null-handling, and automated record count verification.",
+                            challenge: "Inconsistent column formatting and missing values across raw records risked skewing summary metrics until strict validation rules were applied.",
+                            improvement: "I want to automate this acquisition workflow using a scheduled Python script with logging and exception handling so new data updates cleanly."
+                        }
+                    }
+                ]
+            },
+            "presentations-activities": {
+                tag: "COURSEWORK, CASE STUDIES & ACTIVITIES",
+                title: "Presentation and Other Selected Activities",
+                description: "Academic presentations, demonstrations, case studies, and external links showcasing applied learning.",
+                items: [
+                    {
+                        badge: "CASE STUDY & INFOGRAPHIC · S04-G10",
+                        title: "Public Health England COVID-19 Data Failure Case Study",
+                        image: "images/phe-case-study-preview.png",
+                        details: [
+                            { label: "Slides & Demonstration", text: "Visual case study presentation and infographic analysing the October 2020 UK COVID-19 reporting incident where 15,841 cases went unreported." },
+                            { label: "Key Findings & Result", text: "Identified the failure at the Transformation stage caused by legacy Excel (.XLS) 65,536-row limits, and designed an Automated Record Count Validation check to halt incomplete pipelines." },
+                            { label: "My Contribution", text: "Analysed the failed lifecycle stage, formulated the Data Management and DataOps prevention strategies, and co-designed the final presentation." }
+                        ],
+                        links: [
+                            { text: "View Case Study PDF →", url: "artifacts/S04-G10_Topic3_PublicHealthEngland.pdf" }
+                        ],
+                        reflection: {
+                            summary: "Co-created an analytical presentation and infographic investigating the Public Health England data loss incident, proposing Data Management, DataOps, and automated validation safeguards.",
+                            concept: "Demonstrated why legacy spreadsheet tools fail at scale during the Transformation stage and how automated record-count assertions protect data integrity.",
+                            challenge: "Translating technical pipeline failure mechanisms into a concise visual presentation that remained clear and impactful for non-specialist audiences.",
+                            improvement: "As a next step, I plan to implement this exact record-count validation check in Python to simulate catching row truncation automatically."
+                        }
+                    },
+                    {
+                        badge: "EXTERNAL REPOSITORY & ACTIVITIES",
+                        title: "UTM PERSAKA & GitHub Coding Practice",
+                        image: "images/project-portfolio.png",
+                        details: [
+                            { label: "Selected Activities", text: "Active participation in UTM Computing Student Association (PERSAKA) events and continuous C++/Python coding exercises." },
+                            { label: "External Work Link", text: "Explore my portfolio source code, repositories, and upcoming data engineering scripts on GitHub." }
+                        ],
+                        links: [
+                            { text: "Visit GitHub Profile ↗", url: "https://github.com/raniaadlyn" },
+                            { text: "View Portfolio Repository ↗", url: "https://github.com/raniaadlyn/raniaadlyn.github.io" }
+                        ],
+                        reflection: {
+                            summary: "Actively engaged in student computing activities and version-controlled portfolio development to bridge classroom concepts with practical software habits.",
+                            concept: "Practised Git/GitHub version control, semantic web structuring, and modular code organisation.",
+                            challenge: "Balancing time between university coursework, co-curricular commitments, and self-paced technical skill building.",
+                            improvement: "I will continue documenting every workshop and coding milestone in GitHub repositories to build a verifiable portfolio of technical growth."
+                        }
+                    }
+                ]
+            },
+            "certificates": {
+                tag: "CERTIFICATES, WORKSHOPS & BADGES",
+                title: "Certificates & Workshops",
+                description: "Verified certificates and workshop participation milestones.",
+                items: [
+                    {
+                        badge: "CERTIFICATE 01",
+                        title: "Cloud & Technical Workshop Certificate",
+                        image: "images/certificate-aws.png",
+                        details: [
+                            { label: "Issuing Programme", text: "Technical Workshop & Cloud Computing Fundamentals Programme." },
+                            { label: "Skills Covered", text: "Cloud infrastructure concepts, scalable storage fundamentals, and modern computing workflows." }
+                        ],
+                        links: [
+                            { text: "View Certificate PDF →", url: "artifacts/certificate-aws.pdf" }
+                        ]
+                    }
+                ]
+            }
+        };
+
+        function openArtifactCategory(categoryKey) {
+            const category = artifactData[categoryKey];
+            if (!category) return;
+
+            document.getElementById("detail-tag").textContent = category.tag;
+            document.getElementById("detail-title").textContent = category.title;
+            document.getElementById("detail-description").textContent = category.description;
+
+            const container = document.getElementById("detail-items-container");
+            container.innerHTML = category.items.map(function (item) {
+                const detailsHtml = item.details.map(function (d) {
+                    return "<li><strong>" + d.label + ":</strong> " + d.text + "</li>";
+                }).join("");
+
+                const linksHtml = item.links.map(function (l) {
+                    return "<a href=\"" + l.url + "\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-secondary btn-sm\">" + l.text + "</a>";
+                }).join("");
+
+                const reflectionHtml = item.reflection
+                    ? "<div class=\"reflection-box\">" +
+                      "<div class=\"reflection-header\"><span class=\"reflection-pill\">✦ ARTIFACT REFLECTION</span></div>" +
+                      "<div class=\"reflection-grid\">" +
+                      "<div class=\"reflection-point\"><h4>Summary &amp; Contribution</h4><p>" + item.reflection.summary + "</p></div>" +
+                      "<div class=\"reflection-point\"><h4>Data Engineering Concept &amp; Practice</h4><p>" + item.reflection.concept + "</p></div>" +
+                      "<div class=\"reflection-point\"><h4>Challenge &amp; Decision</h4><p>" + item.reflection.challenge + "</p></div>" +
+                      "<div class=\"reflection-point\"><h4>Improvement &amp; Next Step</h4><p>" + item.reflection.improvement + "</p></div>" +
+                      "</div></div>"
+                    : "";
+
+                const noReflectionClass = item.reflection ? "" : " no-reflection";
+
+                return (
+                    "<article class=\"artifact-detail-block\">" +
+                    "<div class=\"detail-top-grid" + noReflectionClass + "\">" +
+                    "<div class=\"detail-photo-wrapper\">" +
+                    "<img src=\"" + item.image + "\" alt=\"" + item.title + "\" class=\"detail-photo\" " +
+                    "onerror=\"this.onerror=null;this.src='https://placehold.co/800x450/F5ECE4/6B4C3B?text=" + encodeURIComponent(item.title) + "';\">" +
+                    "</div>" +
+                    "<div class=\"detail-item-body\">" +
+                    "<span class=\"timeline-category\">" + item.badge + "</span>" +
+                    "<h3>" + item.title + "</h3>" +
+                    "<ul class=\"detail-spec-list\">" + detailsHtml + "</ul>" +
+                    "<div class=\"detail-links-row\">" + linksHtml + "</div>" +
+                    "</div>" +
+                    "</div>" +
+                    reflectionHtml +
+                    "</article>"
+                );
+            }).join("");
+
+            document.getElementById("main-portfolio").classList.add("hidden");
+            document.getElementById("artifact-detail-view").classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function showMainView() {
+            document.getElementById("artifact-detail-view").classList.add("hidden");
+            document.getElementById("main-portfolio").classList.remove("hidden");
+        }
+    </script>
+
+</body>
+</html>
